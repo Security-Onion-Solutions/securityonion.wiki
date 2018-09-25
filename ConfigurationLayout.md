@@ -11,5 +11,11 @@ static:
   broversion: BRO|COMMUNITY
   masterupdate: 0|1
 ```
+The static.sls configuration file houses global configuration settings for your entire grid. Most of these setting can be overridden in the sensorname.sls file.
 
- 
+```
+sensor:
+  interface: bond0
+  mainip: IPADDRESS of the Sensor
+  
+``` 
