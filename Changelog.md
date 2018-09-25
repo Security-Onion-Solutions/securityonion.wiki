@@ -7,6 +7,7 @@
 - Removed the need for any GUI components.
 - All management of Sensors is now centralized.
 - Sensors will "self heal" every 15 minutes.
+- No longer utilize AutoSSH for communication. Replaced with SSL.
 
 ### What hasn't been added yet?
 
