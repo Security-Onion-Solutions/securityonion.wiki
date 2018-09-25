@@ -35,3 +35,8 @@
 - Added Community Bro 1.0.0 to Security Onion.
 - Community Bro runs in a docket container.
 - Community Bro uses AF_Packet for packet acquisition. 
+
+### Logstash
+
+- Default policies are now contained inside the docker container.
+- Filebeat and SSL are used to get events from sensors.
