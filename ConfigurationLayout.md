@@ -4,7 +4,7 @@ static.sls
 
 ```
 static:
-  hnmaster: MASTERHOSTNAME
+  hnmaster: GLOBALHOMENET - This is your home_net for you grid. Can be overridden on each sensor.
   ntpserver: YOURNTPSERVER
   homenet: YOURHOMENET
   proxy: PROXYSERVER
