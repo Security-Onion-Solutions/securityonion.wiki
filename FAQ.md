@@ -11,3 +11,10 @@ For a network range:
 ```
 /opt/so/saltstack/pillar/firewall/addfirewall.sh analyst 192.168.30.0/24
 ```
+
+### Q. How do I restart filebeat on a sensor?  
+A. Run the following commands:  
+
+```
+sudo docker stop so-filebeat && sudo salt-call state.apply filebeat
+```
