@@ -33,7 +33,7 @@
 ### Community Bro
 
 - Added Community Bro 1.0.0 to Security Onion.
-- Community Bro runs in a docket container.
+- Community Bro runs in a docker container.
 - Community Bro uses AF_Packet for packet acquisition. 
 
 ### Logstash
