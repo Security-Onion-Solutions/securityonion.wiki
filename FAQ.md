@@ -1,4 +1,3 @@
-# FAQ
 
 ### Q. How do I allow access to my Kibana instance running on the master?  
 A. To allow access on the master to hit Kibana run one of the following commands:  
