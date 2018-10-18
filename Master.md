@@ -2,7 +2,7 @@ Master Role is here
 
 Docker Containers:
 - common
-- redis
+- [Redis](Redis)
 - [Logstash](Logstash)
 - elasticsearch
 - kibana
