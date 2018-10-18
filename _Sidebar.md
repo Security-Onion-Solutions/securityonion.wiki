@@ -1,3 +1,3 @@
 [Home](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki)  
-[ChangeLog](Changelog) 
+[ChangeLog](Changelog)  
 [ConfigurationLayout](ConfigurationLayout)
