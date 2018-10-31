@@ -1,4 +1,15 @@
-## Technology Preview 1.0
+## Technology Preview 1.0.1
+
+### Changes:
+- Full CentOS 7 support. Install bind-utils if using the minimal install before running setup.
+- "Evaluation Mode". You can now install everything on a single VM.
+- General setup script cleanup and formatting to improve readability.
+
+### Known issues:
+- Setup script has a lot of verbosity. 
+- Eval install only uses 1 worker for Zeek/Community Bro and 1 thread for Suricata. These must be manually adjusted if you have more cores.
+ 
+## Technology Preview 1.0.0
 
 ### General differences
 
