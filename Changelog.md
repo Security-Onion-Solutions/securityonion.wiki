@@ -8,7 +8,8 @@
 - Changed the name from "Technology Preview" to "Hybrid Hunter"
 
 ### Known issues:
-- The checkin gets a single failure from a group conflict on CentOS. This is ok. 
+- The checkin gets a single failure from a group conflict on CentOS. This is ok.
+- The Device/Sensor count does not reflect the correct value in eval mode. 
 - [Proxy settings get applied before you are prompted if you would like to make changes.](https://github.com/TOoSmOotH/securityonion-saltstack/issues/38)
 - Setup script has a lot of verbosity. 
 
