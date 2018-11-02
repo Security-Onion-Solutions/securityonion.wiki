@@ -11,7 +11,7 @@
 - The checkin gets a single failure from a group conflict on CentOS. This is ok. 
 - [Proxy settings get applied before you are prompted if you would like to make changes.](https://github.com/TOoSmOotH/securityonion-saltstack/issues/38)
 - Setup script has a lot of verbosity. 
-- Eval install only uses 1 worker for Bro and 1 thread for Suricata. These must be manually adjusted if you have more cores.
+
  
 ## Hybrid Hunter 1.0.0
 
