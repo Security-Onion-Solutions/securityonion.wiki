@@ -1,8 +1,9 @@
 ## Hybrid Hunter 1.0.1
 
 ### Changes:
+- Make sure you set a hostname with .localdomain in CentOS. use `hostnamectl set-hostname yourhostname` then reboot before the install.
 - Full CentOS 7 support. **Install bind-utils** if using the CentOS minimal install before running setup.
-- "Evaluation Mode". You can now install everything on a single VM.
+- **Evaluation Mode is now here!** You can now install everything on a single VM.
 - General setup script cleanup and formatting to improve readability.
 - Cancel should work more reliably during setup.
 - Changed the name from "Technology Preview" to "Hybrid Hunter"
