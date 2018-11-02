@@ -1,16 +1,17 @@
 ## Hybrid Hunter 1.0.1
 
 ### Changes:
-- Full CentOS 7 support. Install bind-utils if using the minimal install before running setup.
+- Full CentOS 7 support. **Install bind-utils** if using the CentOS minimal install before running setup.
 - "Evaluation Mode". You can now install everything on a single VM.
 - General setup script cleanup and formatting to improve readability.
 - Cancel should work more reliably during setup.
 - Changed the name from "Technology Preview" to "Hybrid Hunter"
 
 ### Known issues:
+- The checkin gets a single failure from a group conflict on CentOS. This is ok. 
 - [Proxy settings get applied before you are prompted if you would like to make changes.](https://github.com/TOoSmOotH/securityonion-saltstack/issues/38)
 - Setup script has a lot of verbosity. 
-- Eval install only uses 1 worker for Zeek/Community Bro and 1 thread for Suricata. These must be manually adjusted if you have more cores.
+- Eval install only uses 1 worker for Bro and 1 thread for Suricata. These must be manually adjusted if you have more cores.
  
 ## Hybrid Hunter 1.0.0
 
