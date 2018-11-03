@@ -3,6 +3,7 @@
 ### Changes:
 - Correct parsing of Suricata events. Thanks Wes Lambert!
 - Turned off some extra Suricata logging that was redundant.
+- eve.json should rotate now.
 - Changed Logstash docker container to new naming convention in the sls.
 - New Logstash docker that includes the new parser.
 
