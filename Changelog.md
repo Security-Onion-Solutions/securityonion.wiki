@@ -1,3 +1,14 @@
+## Hybrid Hunter 1.0.2
+
+### Changes:
+- Correct parsing of Suricata events. Thanks Wes Lambert!
+- Turned off some extra Suricata logging that was redundant.
+- Changed Logstash docker container to new naming convention in the sls.
+- New Logstash docker that includes the new parser.
+
+### Notes:
+You will need to re-install your VMs for this update. Upgrade script is planned for 1.0.3
+
 ## Hybrid Hunter 1.0.1
 
 ### Changes:
