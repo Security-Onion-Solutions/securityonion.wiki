@@ -1,5 +1,5 @@
 [Home](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki)  
-[Release Goals](Release Goals)   
+[Release Goals](Release-Goals)   
 [Change Log](Changelog)  
 [Configuration Layout](ConfigurationLayout)  
 [FAQ](FAQ)
