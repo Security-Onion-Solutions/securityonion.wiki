@@ -1,4 +1,5 @@
-[Home](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki)  
+[Home](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki) 
+[Release Goals](ReleaseGoals)   
 [Change Log](Changelog)  
 [Configuration Layout](ConfigurationLayout)  
 [FAQ](FAQ)
