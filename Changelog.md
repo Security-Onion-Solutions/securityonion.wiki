@@ -4,6 +4,7 @@
 - Change install temp directory to a more secure location.
 - Delete the salt key so you can re-install. 
 - Detect if the bond interface is present, if so skip bond creation.
+- Reduce the verbosity of some install components.
 
 
 
