@@ -2,6 +2,7 @@
 
 ### Changes:
 - Suricata 4.1.0!
+- Elastic Components are now 6.4.2.
 - All dockers install from our official HH repo.
 - Basic upgrade script. See the docs here.
 - Change install temp directory to a more secure location.
