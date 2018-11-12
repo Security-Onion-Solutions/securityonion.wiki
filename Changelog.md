@@ -1,6 +1,9 @@
 ## Hybrid Hunter 1.0.3
 
 ### Changes:
+- Suricata 4.1.0!
+- All dockers install from our official HH repo.
+- Basic upgrade script. See the docs here.
 - Change install temp directory to a more secure location.
 - Delete the salt key so you can re-install. 
 - Reduce the verbosity of some install components.
