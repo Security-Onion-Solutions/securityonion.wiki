@@ -1,3 +1,12 @@
+## Hybrid Hunter 1.0.3
+
+### Changes:
+- Change install temp directory to a more secure location.
+- Delete the salt key so you can re-install. 
+- Detect if the bond interface is present, if so skip bond creation.
+
+
+
 ## Hybrid Hunter 1.0.2
 
 ### Changes:
