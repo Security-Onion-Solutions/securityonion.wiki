@@ -3,9 +3,10 @@
 ### Changes:
 - Change install temp directory to a more secure location.
 - Delete the salt key so you can re-install. 
-- Detect if the bond interface is present, if so skip bond creation.
 - Reduce the verbosity of some install components.
 
+### Notes:
+If you do a re-install on a sensor don't select the bond interface. Just select the member NICS and it will recreate the bond with those interfaces.
 
 
 ## Hybrid Hunter 1.0.2
