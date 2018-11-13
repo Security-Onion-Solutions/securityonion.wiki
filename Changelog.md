@@ -3,8 +3,12 @@
 ### Changes:
 - Suricata 4.1.0!
 - You can now choose Suricata as a meta data source instead of Zeek/Bro - See Notes.
+- Suricata will now restart automatically when changes are made to suricata.yaml or the rules.
 - Elastic Components are now 6.4.2.
 - All dockers install from our official HH repo.
+- Filebeat will now restart if changes are made to filebeat.yml.
+- Zeek/Bro will now restart when changes are made to local.bro, node.cfg, or any policy.
+- so-core docker will restart automatically when changes are made to nginx.conf
 - Basic upgrade script. See the docs here.
 - Change install temp directory to a more secure location.
 - Delete the salt key so you can re-install. 
