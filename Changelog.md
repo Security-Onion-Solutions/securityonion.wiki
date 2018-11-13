@@ -2,7 +2,7 @@
 
 ### Changes:
 - Suricata 4.1.0!
-- You can now choose Suricata as a meta data source instead of Zeek/Bro.
+- You can now choose Suricata as a meta data source instead of Zeek/Bro - See Notes.
 - Elastic Components are now 6.4.2.
 - All dockers install from our official HH repo.
 - Basic upgrade script. See the docs here.
@@ -11,7 +11,7 @@
 - Reduce the verbosity of some install components.
 
 ### Notes:
-Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward. If you choose Suricata it will still prompt you for bro pins/processes. You can set these to 1 for now.
+Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward. If you choose Suricata it will still prompt you for bro pins/processes.
 
 ## Hybrid Hunter 1.0.2
 
