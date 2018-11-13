@@ -4,6 +4,8 @@
 - Suricata 4.1.0!
 - You can now choose Suricata as a meta data source instead of Zeek/Bro - See Notes.
 - Suricata will now restart automatically when changes are made to suricata.yaml or the rules.
+- Custom logstash parsers will auto load on restart if you drop them in the proper custom directory.
+- Logstash will restart if you make changes to the configs.
 - Elastic Components are now 6.4.2.
 - All dockers install from our official HH repo.
 - Filebeat will now restart if changes are made to filebeat.yml.
@@ -16,6 +18,7 @@
 
 ### Notes:
 Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward. If you choose Suricata it will still prompt you for bro pins/processes.
+
 
 ## Hybrid Hunter 1.0.2
 
