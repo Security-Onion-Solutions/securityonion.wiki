@@ -11,7 +11,7 @@
 - Reduce the verbosity of some install components.
 
 ### Notes:
-Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward.
+Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward. If you choose Suricata it will still prompt you for bro pins/processes. You can set these to 1 for now.
 
 ## Hybrid Hunter 1.0.2
 
