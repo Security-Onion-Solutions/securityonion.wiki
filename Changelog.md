@@ -11,7 +11,7 @@
 - Filebeat will now restart if changes are made to filebeat.yml.
 - Zeek/Bro will now restart when changes are made to local.bro, node.cfg, or any policy.
 - so-core docker will restart automatically when changes are made to nginx.conf
-- Basic upgrade script. See the docs here.
+- Basic upgrade script. See the docs [here](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Upgrade-Script)
 - Change install temp directory to a more secure location.
 - Delete the salt key so you can re-install. 
 - Reduce the verbosity of some install components.
