@@ -6,7 +6,7 @@ git pull
 sudo bash updatemaster.sh
 ```
 
-This only needs to be run on the master. If you have a distributed deployment force a highstate on all your connected minions.
+This only needs to be run on the master. If you have a distributed deployment force a highstate on all your connected minions after you ran the update on your master.
 
 ```
 sudo salt '*' state.highstate
