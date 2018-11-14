@@ -15,6 +15,7 @@
 - Change install temp directory to a more secure location.
 - Delete the salt key so you can re-install. 
 - Reduce the verbosity of some install components.
+- Fix a bug in eval mode with Stenographer not setting the proper interface. Thanks Dustin Lee!
 
 ### Notes:
 Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward. If you choose Suricata it will still prompt you for bro pins/processes.
