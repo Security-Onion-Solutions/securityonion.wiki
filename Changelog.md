@@ -21,7 +21,8 @@
 - NIDS dashboard display is limited to count and over time. This will continue to improve in follow up releases.
 
 ### Notes:
-Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward. If you choose Suricata it will still prompt you for bro pins/processes.
+- Suricata Meta Data support adds the ability to use Suricata instead of Zeek/Bro for gathering meta data. Don't expect much to work in this first version as far as parsing or dashboards. We will continue to reel this in as we go forward. If you choose Suricata it will still prompt you for bro pins/processes.
+- If you are doing an eval install and don't have DNS on your network make sure you add the external IP and the hostname of the box to the hosts file. 
 
 
 ## Hybrid Hunter 1.0.2
