@@ -1,3 +1,10 @@
+## Hybrid Hunter 1.0.4 - Under Development
+
+### Changes:
+- Grafana, InfluxDB, Telegraf. Monitor all the things!
+- Ability to change which bro logs you want sent in.
+- Advanced setup option for master setup.
+
 ## Hybrid Hunter 1.0.3
 
 ### Changes:
