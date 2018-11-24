@@ -23,3 +23,7 @@ A. This can be caused by a couple of things. This occurs most commonly when the 
 ```
 sudo salt-call state.apply ca
 ```
+
+### Q. How do I access the PCAP?
+
+A. See the following article on [Pulling PCAP](Pulling-PCAP)
