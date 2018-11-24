@@ -4,6 +4,8 @@
 - Grafana, InfluxDB, Telegraf. Monitor all the things!
 - Ability to change which bro logs you want sent in.
 - Advanced setup option for master setup.
+- Move PCAP tmp directory under /nsm.
+- Create PCAP out directory for pulling pcaps.
 
 ## Hybrid Hunter 1.0.3
 
