@@ -1,11 +1,17 @@
 ## Hybrid Hunter 1.0.4 - Under Development
 
 ### Changes:
+- Checkins every 15 minutes now working.
 - Grafana, InfluxDB, Telegraf. Monitor all the things!
 - Ability to change which bro logs you want sent in.
 - Advanced setup option for master setup.
 - Move PCAP tmp directory under /nsm.
 - Create PCAP out directory for pulling pcaps.
+
+
+### Notes:
+Scheduling is now working properly in salt. This mean if you stop a required service it will automatically restart when it checks in again within 15 minutes. This won't fix an issue with why a service is crashing but will restart it. 
+
 
 ## Hybrid Hunter 1.0.3
 
