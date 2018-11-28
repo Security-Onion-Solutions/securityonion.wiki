@@ -4,6 +4,7 @@
 - Checkins every 15 minutes are now working.
 - Fixed an issue with storage nodes only using 1 pipeline worker. You should see a performance boost on dedicated storage nodes.
 - Grafana, InfluxDB, Telegraf. Monitor all the things! See the docs here.
+- You can now use Jinja in custom Logstash templates.
 - Ability to change which bro logs you want sent in.
 - Advanced setup option for master setup.
 - Move PCAP tmp directory under /nsm.
