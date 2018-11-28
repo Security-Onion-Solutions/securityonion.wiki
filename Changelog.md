@@ -1,13 +1,13 @@
 ## Hybrid Hunter 1.0.4 - Under Development
 
 ### Changes:
-- Checkins every 15 minutes now working.
+- Checkins every 15 minutes are now working.
 - Fixed an issue with storage nodes only using 1 pipeline worker. You should see a performance boost on dedicated storage nodes.
-- Grafana, InfluxDB, Telegraf. Monitor all the things!
+- Grafana, InfluxDB, Telegraf. Monitor all the things! See the docs here.
 - Ability to change which bro logs you want sent in.
 - Advanced setup option for master setup.
 - Move PCAP tmp directory under /nsm.
-- Create PCAP out directory for pulling pcaps.
+- Create PCAP out directory for pulling pcaps. This is in preparation for the API coming in a later version.
 
 
 ### Notes:
