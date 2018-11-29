@@ -12,7 +12,7 @@
 
 
 ### Notes:
-Scheduling is now working properly in salt. This mean if you stop a required service it will automatically restart when it checks in again within 15 minutes. This won't fix an issue with why a service is crashing but will restart it. 
+Scheduling is now working properly in salt. This means if you stop a required service it will automatically restart when it checks in again within 15 minutes. This won't fix an issue with why a service is crashing but will restart it. 
 
 
 ## Hybrid Hunter 1.0.3
