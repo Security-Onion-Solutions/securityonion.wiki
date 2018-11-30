@@ -1,5 +1,5 @@
 # Getting Started
-Starting in Hybrid Hunter v1.4.0 comprehensive monitoring of all the devices in your grid is now included. You can access the interface by connecting to your master on port 3000:
+Starting in Hybrid Hunter v1.0.4 comprehensive monitoring of all the devices in your grid is now included. You can access the interface by connecting to your master on port 3000:
 
 ```
 http://<masterserver>:3000
