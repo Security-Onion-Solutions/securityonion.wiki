@@ -1,9 +1,9 @@
-## Hybrid Hunter 1.0.4 - Under Development
+## Hybrid Hunter 1.0.4 
 
 ### Changes:
 - Checkins every 15 minutes are now working.
 - Fixed an issue with storage nodes only using 1 pipeline worker. You should see a performance boost on dedicated storage nodes.
-- Grafana, InfluxDB, Telegraf. Monitor all the things! See the docs here.
+- Grafana, InfluxDB, Telegraf. Monitor all the things! See the docs [here](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Grafana).
 - Setting the MTU for a sensor in advanced install will now actually set the MTU.
 - You can now re-run setup and re-configure a device.
 - Ability to change which bro logs you want sent in.
