@@ -5,9 +5,9 @@
 - Fixed an issue with storage nodes only using 1 pipeline worker. You should see a performance boost on dedicated storage nodes.
 - Grafana, InfluxDB, Telegraf. Monitor all the things! See the docs [here](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Grafana).
 - Setting the MTU for a sensor in advanced install will now actually set the MTU.
-- You can now re-run setup and re-configure a device.
-- Ability to change which bro logs you want sent in.
+- You can now re-run setup and re-configure a device. [Details](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Upgrade-Script)
 - Advanced setup option for master setup.
+- Ability to change which bro logs you want sent in during advanced master install.
 - Move PCAP tmp directory under /nsm.
 - Create PCAP out directory for pulling pcaps. This is in preparation for the API coming in a later version.
 
