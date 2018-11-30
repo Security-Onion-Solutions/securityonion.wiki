@@ -13,7 +13,8 @@
 
 
 ### Notes:
-Scheduling is now working properly in salt. This means if you stop a required service it will automatically restart when it checks in again within 15 minutes. This won't fix an issue with why a service is crashing but will restart it. 
+- Due to a lot of changes in the pillars you will need to sync the repo and re-run setup on all existing HH nodes. All of your ES data etc should remain the same. 
+- Scheduling is now working properly in salt. This means if you stop a required service it will automatically restart when it checks in again within 15 minutes. This won't fix an issue with why a service is crashing but will restart it. 
 
 
 ## Hybrid Hunter 1.0.3
