@@ -5,7 +5,7 @@ cd securityonion-saltstack
 git pull
 sudo bash updatemaster.sh
 ```
-*NEW* in 1.0.4 you can now re-install and keep all of your data. This will redo your pillar files so if you had made any customizations to those please keep this in mind. 
+**NEW** in 1.0.4 you can now re-install and keep all of your data. This will redo your pillar files so if you had made any customizations to those please keep this in mind. 
 
 This only needs to be run on the master. If you have a distributed deployment force a highstate on all your connected minions after you ran the update on your master.
 
