@@ -4,7 +4,8 @@
 - Curator should trim the ES indexes on storage nodes.
 - Addition of Fleet and Mysql.
 - Access to web components is now done through port 443.
-- Authentication is now enabled.
+- Authentication is now enabled. See the docs here.
+- CentOS will now use the local docker registry.
 
 
 ## Hybrid Hunter 1.0.4 
