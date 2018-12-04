@@ -1,3 +1,12 @@
+## Hybrid Hunter 1.0.5 - Under Development
+
+### Changes:
+- Curator should trim the ES indexes on storage nodes.
+- Addition of Fleet and Mysql.
+- Access to web components is now done through port 443.
+- Authentication is now enabled.
+
+
 ## Hybrid Hunter 1.0.4 
 
 ### Changes:
