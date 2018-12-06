@@ -1,11 +1,16 @@
 ## Hybrid Hunter 1.0.5 - Under Development
 
 ### Changes:
-- Curator should trim the ES indexes on storage nodes.
-- Addition of Fleet and Mysql.
 - Access to web components is now done through port 443.
+- Addition of Fleet and Mysql.
 - Authentication is now enabled. See the docs here.
+- Curator should trim the ES indexes on storage nodes.
 - CentOS will now use the local docker registry.
+- Elastalert should now be configured to read rules from `/opt/so/rules/elastalert` and log to `/opt/so/log/elastalert` for master nodes and Eval Mode.
+- Eval Mode now uses Filebeat instead of a file input for sending logs to Logstash.
+- General Salt state module cleanup.
+- Redis should not longer start in Eval Mode.
+
 
 
 ## Hybrid Hunter 1.0.4 
