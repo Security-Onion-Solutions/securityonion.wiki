@@ -2,9 +2,9 @@ These are our current milestones that need to be completed before we can move fo
 
 # Alpha
 - Centos 7 Support - **Complete**
-- Upgrade Process for simple updates
+- Upgrade Process for simple updates - **Complete**
 - Wazuh support including dedicated nodes for large endpoint implementations
-- Full grid monitoring with Grafana/Telegraf
+- Full grid monitoring with Grafana/Telegraf - **Complete**
 - PCAP API for PCAP retreival
 - Conversion process for existing installs with rollback
 - Multi-Factor authentication for Kibana
