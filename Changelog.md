@@ -2,7 +2,7 @@
 
 ### Changes:
 - Access to web components is now done through port 443.
-- Addition of Fleet and Mysql.
+- Addition of Fleet, Wazuh, and Mysql!!
 - CentOS will now use the local docker registry.
 - Curator should trim the ES indexes on storage nodes.
 - Elastalert should now be configured to read rules from `/opt/so/rules/elastalert` and log to `/opt/so/log/elastalert` for master nodes and Eval Mode.
@@ -11,8 +11,10 @@
 - NIDS Alert search adjusted to query new `ids` event_type.
 - General Salt state module cleanup.
 - Redis should not longer start in Eval Mode.
+- Re-Install process completely reworked.
 
-
+### Notes:
+- In 1.0.5 you can now re-install over top of an existing install and fully retain the data in ES, MySQL, Fleet etc. Do not delete the /opt/so on the master before a re-install or you will lose access to fleet and mysql. It will also retain the current SSL certificates. This is important because once you deploy osquery agents they are locked to the original cert. 
 
 ## Hybrid Hunter 1.0.4 
 
