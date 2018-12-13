@@ -3,12 +3,11 @@
 ### Changes:
 - Access to web components is now done through port 443.
 - Addition of Fleet and Mysql.
-- Authentication is now enabled. See the docs here.
 - CentOS will now use the local docker registry.
 - Curator should trim the ES indexes on storage nodes.
 - Elastalert should now be configured to read rules from `/opt/so/rules/elastalert` and log to `/opt/so/log/elastalert` for master nodes and Eval Mode.
 - Eval Mode now uses Filebeat instead of a file input for sending logs to Logstash.
-- Nginx proxying based on app name (e.g. `/kibana`, `/grafana`).
+- Nginx proxying based on app name (e.g. `/kibana`, `/grafana`,'/fleet').
 - NIDS Alert search adjusted to query new `ids` event_type.
 - General Salt state module cleanup.
 - Redis should not longer start in Eval Mode.
