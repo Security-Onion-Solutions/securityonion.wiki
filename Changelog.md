@@ -1,4 +1,4 @@
-## Hybrid Hunter 1.0.5 - Under Development
+## Hybrid Hunter 1.0.5 
 
 ### Changes:
 - Access to web components is now done through port 443.
