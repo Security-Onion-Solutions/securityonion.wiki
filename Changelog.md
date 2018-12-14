@@ -17,6 +17,7 @@
 
 ### Notes:
 - In 1.0.5 you can now re-install over top of an existing install and fully retain the data in ES, MySQL, Fleet etc. Do not delete the /opt/so on the master before a re-install or you will lose access to fleet and mysql. It will also retain the current SSL certificates. This is important because once you deploy osquery agents they are locked to the original cert. 
+- The TLS server certificate presented when adding a new host in Fleet is actually the Nginx proxy certificate and will not allow certificate validation from osquery endpoints (Launcher will work using the `--insecure` flag). The Fleet certificate that should be distributed is located here: `/etc/pki/fleet.crt`.
 
 ## Hybrid Hunter 1.0.4 
 
