@@ -2,18 +2,18 @@
 
 ### Changes:
 - Access to web components is now done through port 443.
-- Fleet installation for Master role to manage OSQuery endpoints through API port 8080.
-- MySQL container for Fleet and roadmap items (e.g. user auth, potential alert data, etc).
-- Wazuh manager and agent installed to provide host-based monitoring for all roles.
 - CentOS will now use the local docker registry.
 - Curator should trim the ES indexes on storage nodes.
 - Elastalert should now be configured to read rules from `/opt/so/rules/elastalert` and log to `/opt/so/log/elastalert` for master nodes and Eval Mode.
 - Eval Mode now uses Filebeat instead of a file input for sending logs to Logstash.
+- Fleet installation for Master role to manage OSQuery endpoints through API port 8080.
+- General Salt state module cleanup.
+- MySQL container for Fleet and roadmap items (e.g. user auth, potential alert data, etc).
 - Nginx proxying based on app name (e.g. `/kibana`, `/grafana`,`/fleet`).
 - NIDS Alert search adjusted to query new `ids` event_type.
-- General Salt state module cleanup.
 - Redis should not longer start in Eval Mode.
 - Re-Install process completely reworked.
+- Wazuh manager and agent installed to provide host-based monitoring for all roles.
 
 ### Notes:
 - In 1.0.5 you can now re-install over top of an existing install and fully retain the data in ES, MySQL, Fleet etc. Do not delete the /opt/so on the master before a re-install or you will lose access to fleet and mysql. It will also retain the current SSL certificates. This is important because once you deploy osquery agents they are locked to the original cert. 
