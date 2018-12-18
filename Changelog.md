@@ -11,7 +11,6 @@
 - MySQL container for Fleet and roadmap items (e.g. user auth, potential alert data, etc).
 - Nginx proxying based on app name (e.g. `/kibana`, `/grafana`,`/fleet`).
 - NIDS Alert search adjusted to query new `ids` event_type.
-- Redis should not longer start in Eval Mode.
 - Re-Install process completely reworked.
 - Wazuh manager and agent installed to provide host-based monitoring for all roles.
 
