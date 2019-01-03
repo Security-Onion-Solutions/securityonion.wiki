@@ -1,3 +1,8 @@
+## Hybrid Hunter 1.0.6 
+
+### Changes:
+- Updated Elastic Stack Components to 6.5.2
+
 ## Hybrid Hunter 1.0.5 
 
 ### Changes:
