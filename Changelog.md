@@ -9,7 +9,7 @@
   - Updated version to 2.6.1. The last "Bro" version.
   - Removed proxy calculation code from salt because this is no longer needed.
   - Now using logger to write the log files.
-  - Added HASSH support. 
+  - Added HASSH support.
 
 ## Hybrid Hunter 1.0.5 
 
