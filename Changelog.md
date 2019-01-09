@@ -11,6 +11,10 @@
   - Now using logger to write the log files.
   - Added HASSH support.
 
+### Notes:
+- If upgrading from 1.0.5 you will need to remove the local.bro from the exclude list text file. There are changes to bro to load hassh.
+
+
 ## Hybrid Hunter 1.0.5 
 
 ### Changes:
