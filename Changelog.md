@@ -2,6 +2,14 @@
 
 ### Changes:
 - Updated Elastic Stack Components to 6.5.2
+- Fixed an issue that was causing custom dashboards not to load.
+- Added additional wait time when starting the Kibana docker so it can fully initialize before applying dashboards. This only applies on first install or when you add a new custom dashboard to salt.
+- Suricata updated to 4.1.2
+- Zeek updates:
+  - Updated version to 2.6.1. The last "Bro" version.
+  - Removed proxy calculation code from salt because this is no longer needed.
+  - Now using logger to write the log files.
+  - Added HASSH support. 
 
 ## Hybrid Hunter 1.0.5 
 
