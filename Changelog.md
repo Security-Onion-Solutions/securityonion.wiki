@@ -10,6 +10,7 @@
   - Removed proxy calculation code from salt because this is no longer needed.
   - Now using logger to write the log files.
   - Added HASSH support.
+- Removed firewall rules for analyst that are no longer needed now that NGINX proxies the connections.
 
 ### Notes:
 - If upgrading from 1.0.5 you will need to remove the local.bro from the exclude list text file. There are changes to bro to load hassh.
