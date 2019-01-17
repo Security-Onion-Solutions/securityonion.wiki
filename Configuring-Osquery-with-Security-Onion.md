@@ -23,4 +23,4 @@ Now we need to apply the security onion configuration:
 
 Allow access from your client networks so the clients can access the api:  
   
-sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh osquery_endpoint 192.168.0.0/16
+`sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh osquery_endpoint 192.168.0.0/16 `
