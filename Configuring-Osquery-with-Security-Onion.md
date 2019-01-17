@@ -19,7 +19,7 @@ The certificate needed for clients to connect to the master is located on the ma
   
 Now we need to apply the security onion configuration:
 
-`docker exec -it so-fleet fleetctl apply -f /tmp/osquery.conf'  
+`docker exec -it so-fleet fleetctl apply -f /tmp/osquery.conf `  
 
 Allow access from your client networks so the clients can access the api:  
   
