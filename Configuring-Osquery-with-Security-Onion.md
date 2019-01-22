@@ -19,7 +19,7 @@ The certificate needed for clients to connect to the master is located on the ma
   
 Now we need to apply the security onion configuration:
 
-`docker exec -it so-fleet /bin/sh `  
+`sudo docker exec -it so-fleet /bin/sh `  
 Replace MASTERSERVER with the IP of the master:   
 `fleetctl config set --address https://MASTERSERVER --tls-skip-verify `   
 `fleetctl login `  
