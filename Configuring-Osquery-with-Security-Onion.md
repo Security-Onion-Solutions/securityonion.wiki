@@ -31,3 +31,5 @@ Replace MASTERSERVER with the IP of the master:
 Allow access from your client networks so the clients can access the api:  
   
 `sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh osquery_endpoint 192.168.0.0/16 `
+
+Next step is to [configure your clients](Osquery-Client-Configuration).
