@@ -1,30 +1,19 @@
-# HH Osquery - Client Deployment & Kibana Dashboards
-
- ### Prerequisites
- -Fleet initial setup complete (see [here](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Configuring-OSQuery-with-Security-Onion))
- 
- -HH osquery configuration loaded  (`fleetctl apply -f osquery.conf`, [osquery.conf](https://gist.github.com/defensivedepth/9fefa4bda5945ff554243cad7eac9722))   
-
-
-
 ### Osquery Deployment 
 
 To deploy osquery, you will need to use the following information:
 
 
 Fleet Host IP -   
-		$HostIP:8080
+		$MASTERSERVER:8080
 
 
 Fleet enroll secret -   
    Can be found in the Fleet Web UI or by using fleetctl (`fleetctl get enroll-secret`)
         
 Fleet certificate -   
-	Do not use the one in the Fleet UI - instead, use the cert here: `/etc/pki/fleet.crt`
+	Do not use the one in the Fleet UI - instead, use the cert here: `/etc/pki/fleet.crt` on the master. You can use scp to copy it local.
 
-        
-Use the following flag file as a starting point: [osquery.flags](https://gist.github.com/defensivedepth/161c62677334c3118163881e055d9caf)
-
+    
 
 ### Osquery data in Kibana
 
