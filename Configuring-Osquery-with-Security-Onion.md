@@ -21,9 +21,11 @@ Now we need to apply the security onion configuration:
 
 `sudo docker exec -it so-fleet /bin/sh `  
 Replace MASTERSERVER with the IP of the master:   
+  
+
 `fleetctl config set --address https://MASTERSERVER --tls-skip-verify `   
 `fleetctl login `  
-`fleetctl apply -f /tmp/osquery.conf `  
+`sh /tmp/hh-post-login.sh `    
 `exit `  
 
 Allow access from your client networks so the clients can access the api:  
