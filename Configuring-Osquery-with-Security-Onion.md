@@ -20,6 +20,7 @@ The certificate needed for clients to connect to the master is located on the ma
 Now we need to apply the security onion configuration:
 
 `sudo docker exec -it so-fleet /bin/sh `  
+  
 Replace MASTERSERVER with the IP of the master:   
   
 
