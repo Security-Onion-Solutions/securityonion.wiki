@@ -15,7 +15,7 @@ Follow the wizard and enter in the required information:
 [[images/orgdeets.png|alt=org]]  
 [[images/webaddress.png|alt=webaddress]]  
 
-The certificate needed for clients to connect to the master is located on the master in /etc/pki/fleet.crt You will need to save this locally for use with distributing your clients. This guide does not cover client deployments.
+The certificate needed for clients to connect to the master is located on the master in /etc/pki/fleet.crt You will need to save this locally for use with distributing your clients. This guide does not cover client deployments. You can go [here for that.](/Osquery-Client-Configuration)
   
 Now we need to apply the security onion configuration:
 
