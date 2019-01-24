@@ -24,7 +24,7 @@ Now we need to apply the security onion configuration:
 Replace MASTERSERVER with the IP of the master:   
   
 
-`fleetctl config set --address https://MASTERSERVER --tls-skip-verify && fleetctl login && sh /packs/hh-post-login.sh `    
+`fleetctl config set --address https://MASTERSERVER --tls-skip-verify && fleetctl login && sh /packs//hh/hh-post-login.sh `    
   
 `exit `  
 
