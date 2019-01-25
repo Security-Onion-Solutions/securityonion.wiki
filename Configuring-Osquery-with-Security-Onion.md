@@ -17,7 +17,7 @@ Follow the wizard and enter in the required information:
 
 The certificate needed for clients to connect to the master is located on the master in /etc/pki/fleet.crt You will need to save this locally for use with distributing your clients. This guide does not cover client deployments. You can go [here for that.](Osquery-Client-Configuration)
   
-Now we need to apply the security onion configuration:
+Now we need to apply the Security Onion configuration:
 
 `sudo docker exec -it so-fleet /bin/sh `  
   
@@ -28,7 +28,7 @@ Replace MASTERSERVER with the IP of the master:
   
 `exit `  
 
-Allow access from your client networks so the clients can access the api:  
+Allow access from your client networks so the clients can access the API:  
   
 `sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh osquery_endpoint 192.168.0.0/16 `
 
