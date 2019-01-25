@@ -21,22 +21,39 @@ Fleet certificate -
 5. Create a plain text file called osq and put the enroll secret inside of it.
 5. Create a flags file called C:\ProgramData\osquery\osquery.flags.default using the following example:  
 `--tls_hostname=devmastercentos:8080  
+
  --tls_server_certs=C:\ProgramData\osquery\certs\fleet.pem  
+
  --host_identifier=uuid  
+
  --enroll_tls_endpoint=/api/v1/osquery/enroll  
+
  --config_plugin=tls  
+
  --config_tls_endpoint=/api/v1/osquery/config  
+
  --config_tls_refresh=10  
+
  --disable_distributed=false  
+
  --distributed_plugin=tls  
+
  --distributed_interval=10  
+
  --distributed_tls_max_attempts=3  
+
  --distributed_tls_read_endpoint=/api/v1/osquery/distributed/read  
+
  --distributed_tls_write_endpoint=/api/v1/osquery/distributed/write  
+
  --logger_plugin=tls  
+
  --logger_tls_endpoint=/api/v1/osquery/log  
+
  --logger_tls_period=10  
+
  --enroll_secret_path=C:\ProgramData\osquery\osq  
+
  --logger_snapshot_event_type=true`  
  
     
