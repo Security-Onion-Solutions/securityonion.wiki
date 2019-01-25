@@ -3,6 +3,7 @@
 ### Changes:
 - Updated Elastic Stack Components to 6.5.2
 - Fixed an issue that was causing custom dashboards not to load.
+- Fixed a salt race condition that would fail applying firewall rules resulting in the install to fail. Detail found [here.](https://github.com/Security-Onion-Solutions/securityonion-saltstack/issues/16)
 - Added additional wait time when starting the Kibana docker so it can fully initialize before applying dashboards. This only applies on first install or when you add a new custom dashboard to salt.
 - Suricata updated to 4.1.2
 - Zeek updates:
@@ -11,9 +12,14 @@
   - Now using logger to write the log files.
   - Added HASSH support.
 - Removed firewall rules for analyst that are no longer needed now that NGINX proxies the connections.
+- Updated to the latest Fleet version to 2.0.2. 
+- Fully integrated Fleet support. You can now pivot by clicking LiveQuery in Kibana to the fleet interface to interact directly with hosts. [Follow this guide to set it up.](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Configuring-Osquery-with-Security-Onion)
+- Added Osquery rule packs from Palantir. Their repo is [here.](https://github.com/palantir/osquery-configuration)
 
 ### Notes:
 - If upgrading from 1.0.5 you will need to remove the local.bro from the exclude list text file. There are changes to bro to load hassh.
+- The Palantir rule packs are not enabled by default. You will need to add hosts to this inside of Fleet.
+- Current dashboards for Osquery data are extremely basic. Look for these to get better over time. Better yet please submit your dashboards and its possible that it will wind up in the distro!
 
 
 ## Hybrid Hunter 1.0.5 
