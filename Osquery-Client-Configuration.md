@@ -21,7 +21,7 @@ Fleet certificate -
 5. Create a plain text file called osq and put the enroll secret inside of it.
 6. Create a flags file called C:\ProgramData\osquery\osquery.flags.default using the following example:  
 
---tls_hostname=devmastercentos:8080
+--tls_hostname=devmastercentos:8080  
 --tls_server_certs=C:\ProgramData\osquery\certs\fleet.pem
 --host_identifier=uuid  
 --enroll_tls_endpoint=/api/v1/osquery/enroll  
@@ -39,6 +39,7 @@ Fleet certificate -
 --logger_tls_period=10  
 --enroll_secret_path=C:\ProgramData\osquery\osq  
 --logger_snapshot_event_type=true  
+
 7. Start the service. The host should show up in the console within a few seconds.  
     
 
