@@ -6,7 +6,7 @@ Enable access from your host to the master:
 
 Once you have enabled the access connect to your server from a browser to:  
   
-`http://MASTERSERVER/fleet/setup`
+`https://MASTERSERVER/fleet/setup`
 
 Follow the wizard and enter in the required information:  
   
