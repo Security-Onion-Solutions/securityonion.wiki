@@ -1,4 +1,4 @@
-The following documentation will guide you on how to configure the Security Onion components for OSQuery. There are a few steps that are needed in order to get this up and running. 
+The following documentation will guide you on how to configure the Security Onion components for Osquery. There are a few steps that are needed in order to get this up and running. 
 
 Enable access from your host to the master: 
    
