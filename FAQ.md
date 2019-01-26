@@ -28,6 +28,6 @@ sudo salt-call state.apply ca
 
 A. See the following article on [Pulling PCAP](Pulling-PCAP)
 
-### Q. How do I access Grafana
+### Q. How do I access Grafana?
 
 A. See the following article on [Grafana](Grafana)
