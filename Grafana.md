@@ -1,8 +1,8 @@
 # Getting Started
-Starting in Hybrid Hunter v1.0.4 comprehensive monitoring of all the devices in your grid is now included. You can access the interface by connecting to your master on port 3000:
+To access Grafana, navigate to: `https://<masterserver>/grafana`.
 
+Enter the following credentials:
 ```
-https://<masterserver>/grafana
 username: admin
 password: augusta
 ```
