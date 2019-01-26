@@ -14,6 +14,6 @@ If you want to change this password you can modify the following on the master:
   - GF_SECURITY_ADMIN_PASSWORD=augusta
 ```
 ## Modifying Dashboards
-To modify the dashboards, you will need to duplicate them. We are looking for dashboards to include, so please post them to [/r/securityonion](https://www.reddit.com/r/securityonion)
+To modify the dashboards, you will need to duplicate them. We are looking for dashboards to include, so please post them to [/r/securityonion](https://www.reddit.com/r/securityonion).
 
   
