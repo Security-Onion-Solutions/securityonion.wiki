@@ -13,7 +13,7 @@
 
 
 ### Notes:
-- It is a known issue that if you try to forward an event to The Hive that does not contain a source and destination that it will throw an exception.
+- Attempting to send a Bro event to The Hive that does not contain a source and destination IP (ex. Bro files, or X509) will result in an exception - a fix for this will be implemented in the next release.
 
 ## Hybrid Hunter 1.0.6 
 
