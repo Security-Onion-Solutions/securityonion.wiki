@@ -1,0 +1,1 @@
+This page is how you set up the hive.
