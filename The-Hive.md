@@ -8,3 +8,7 @@ Next connect to your https://YOURMASTER and select The Hive link. Log in with th
 
 `username: hiveadmin`  
 `password: hivechangeme`
+
+In Kibana you can add events by clicking on the scripted field. This will use the API to add this new event.
+ 
+[[images/TheHivePivot.png|alt=Pivot]]  
