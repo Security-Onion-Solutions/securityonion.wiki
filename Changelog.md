@@ -10,6 +10,7 @@
 - Reduced the RAM usage for ES in Eval mode. [#25](https://github.com/Security-Onion-Solutions/securityonion-saltstack/issues/26)
 - Fresh dockers for all the things to bring everything to 1.0.7
 - New utility docker called SOctopus
+- New html landing page now in dark mode
 
 
 ### Notes:
