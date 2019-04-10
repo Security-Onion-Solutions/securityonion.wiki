@@ -1,3 +1,11 @@
+## Hybrid Hunter 1.0.8 In Development 
+
+### Changes:
+- Install progress bar during setup
+- Added Grafana plugins
+- The Hive Docker moved to Centos 7 based
+
+
 ## Hybrid Hunter 1.0.7 
 
 ### Changes:
