@@ -1,35 +1,28 @@
-The following documentation will guide you on how to configure the Security Onion components for Osquery. There are a few steps that are needed in order to get this up and running. 
+### Osquery Deployment 
 
-Enable access from your host to the master: 
-   
-`sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh analyst 192.168.54.20` 
+Open the firewall on the master to allow endpoints to connect. This is automatically done for all parts of the SO architecture so this is for your endpoints.
 
-Once you have enabled the access connect to your server from a browser to:  
-  
-`https://MASTERSERVER/fleet/setup`
+`sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh osquery_endpoint 192.168.0.0/16`
 
-Follow the wizard and enter in the required information:  
-  
-  
-[[images/setuposq.png|alt=setup]]  
-[[images/orgdeets.png|alt=org]]  
-[[images/webaddress.png|alt=webaddress]]  
+Now we need to run the fleet setup so the packages get auto generated and the initial fleet setup can complete:
 
-The certificate needed for clients to connect to the master is located on the master in /etc/pki/fleet.crt You will need to save this locally for use with distributing your clients. This guide does not cover client deployments. You can go [here for that.](Osquery-Client-Configuration)
-  
-Now we need to apply the Security Onion configuration:
+`sudo sh /opt/so/conf/fleet/so-fleet-setup.sh <MASTER DNS NAME> admin@myorg.com`
 
-`sudo docker exec -it so-fleet /bin/sh `  
-  
-Replace MASTERSERVER with the IP of the master:   
-  
+The DNS name is important! The setup script will embed it into the osquery packages. Once this script is finished, you can login to fleet with the information provided, as well as navigate to the osquery packages webpage (https://MASTER/packages/) to download the packages. By default, the packages are set to autoupdate, but that option is builtin and can be easily disabled. 
 
-`fleetctl config set --address https://MASTERSERVER --tls-skip-verify && fleetctl login && sh /packs//hh/hh-post-login.sh `    
-  
-`exit `  
+### Osquery data in Kibana
 
-Allow access from your client networks so the clients can access the API:  
-  
-`sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh osquery_endpoint 192.168.0.0/16 `
+All osquery logs can be found by using the following query:  `event_type: osquery`
 
-Next step is to [configure your clients](Osquery-Client-Configuration).
+
+##### Dashboard: Osquery - Overview
+
+This dashboard gives an overview of the osquery logs. It should work out of the box no matter how you schedule or name your queries & packs as long as the osquery configuration (from the prereq) is used.
+
+
+##### Dashboard: Osquery - Chrome Extensions
+
+This dashboard gives an idea of how to visualize osquery data - in this example, Chrome Extensions. This dashboard is not linked on the navigation page but can be found at https://MASTERSERVER/kibana/blah . For this dashboard to work the following query should be scheduled (it's a bit longer because it filters out common benign Chrome extensions). Also, the query name should include the word `chrome` somewhere in it.
+
+
+`SELECT users.username,chrome_extensions.*,chrome_extensions.path FROM users CROSS JOIN chrome_extensions USING (uid) where identifier not in ('aapocclcgogkmnckokdopfmhonfmgoek','aohghmighlieiainnegkcijnfilokake', 'apdfllckaahabafndbhieahigkjlhalf','felcaaldnbdncclmgdcncolpebgiejap','pjkljhegncpnkpknbcohdijeoejaedia','pkedcjkdefgpdelpbcmbmeomcjbeemfm','blpcfgokakmgnkcojhhkbfbldkacnbeo','ghbmnnjooekpmoecnnnilnnbdlolhkhi','nmmhkkegccagdldgiimedpiccmgmieda');`
