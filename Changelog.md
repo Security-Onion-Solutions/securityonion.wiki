@@ -1,9 +1,15 @@
-## Hybrid Hunter 1.0.8 In Development 
+## Hybrid Hunter 1.0.8
 
 ### Changes:
-- Install progress bar during setup
-- Added Grafana plugins
-- The Hive Docker moved to Centos 7 based
+- Suricata 4.1.4
+- Eval and Master installs now ask which components you would like to install
+- Fleet (osquery) now has it's own additional setup script
+- Fleet setup script now generates auto install packages for Windows, CentOS, and Ubuntu
+- When Fleet setup is completed, all SO nodes will auto install the appropriate auto install package
+- We now have a progress bar during install!
+- The setup script will now tell you if it was successful
+- Added Grafana plugin Pie Chart
+- The Hive Docker moved to Centos 7 based container
 
 
 ## Hybrid Hunter 1.0.7 
