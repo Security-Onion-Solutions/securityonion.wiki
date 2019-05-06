@@ -1,47 +1,14 @@
 ### Osquery Deployment 
 
-To deploy osquery, you will need to use the following information:
+Open the firewall on the master to allow endpoints to connect. This is automatically done for all parts of the SO architecture so this is for your endpoints.
 
+`sudo /opt/so/saltstack/pillar/firewall/addfirewall.sh osquery_endpoint 192.168.0.0/16`
 
-Fleet Host IP -   
-		$MASTERSERVER:8080
+Now we need to run the fleet setup so the packages get auto generated and the initial fleet setup can complete:
 
+`sudo sh /opt/so/conf/fleet/so-fleet-setup.sh <MASTER DNS NAME> admin@myorg.com`
 
-Fleet enroll secret -   
-   Can be found in the Fleet Web UI or by using fleetctl (`fleetctl get enroll-secret`)
-        
-Fleet certificate -   
-	Do not use the one in the Fleet UI - instead, use the cert here: `/etc/pki/fleet.crt` on the master. You can use scp to copy it local. Or you can simply cat it and copy and paste it.
-
-## Setting up Windows Agents  
-1. Install [chocolatey.](https://chocolatey.org/)  
-2. Install the Osquery package: `choco install osquery`
-3. Follow this [guide](https://osquery.readthedocs.io/en/stable/installation/install-windows/) on getting the initial daemon up and running.  
-4. Copy the fleet.crt to fleet.pem in the C:\ProgramData\osquery\certs directory.  
-5. Create a plain text file called osq and put the enroll secret inside of it.
-6. Create a flags file called C:\ProgramData\osquery\osquery.flags.default using the following example:  
-
---tls_hostname=devmastercentos:8080  
---tls_server_certs=C:\ProgramData\osquery\certs\fleet.pem
---host_identifier=uuid  
---enroll_tls_endpoint=/api/v1/osquery/enroll  
---config_plugin=tls  
---config_tls_endpoint=/api/v1/osquery/config  
---config_tls_refresh=10  
---disable_distributed=false  
---distributed_plugin=tls  
---distributed_interval=10  
---distributed_tls_max_attempts=3  
---distributed_tls_read_endpoint=/api/v1/osquery/distributed/read  
---distributed_tls_write_endpoint=/api/v1/osquery/distributed/write  
---logger_plugin=tls  
---logger_tls_endpoint=/api/v1/osquery/log  
---logger_tls_period=10  
---enroll_secret_path=C:\ProgramData\osquery\osq  
---logger_snapshot_event_type=true  
-
-7. Start the service. The host should show up in the console within a few seconds.  
-    
+The DNS name is important! The setup script will embed it into the osquery packages. Once this script is finished, you can login to fleet with the information provided, as well as navigate to the osquery packages webpage (https://MASTER/packages/) to download the packages. By default, the packages are set to autoupdate, but that option is builtin and can be easily disabled. 
 
 ### Osquery data in Kibana
 
