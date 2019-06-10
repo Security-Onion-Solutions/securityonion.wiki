@@ -1,3 +1,12 @@
+## Hybrid Hunter Alpha 1.1.0
+
+### Changes:
+- Alpha is here!!
+- There is a new PCAP interface called sensoroni. Pivoting is done via kibana. See details here.
+- We now have an ISO that partitions and installs CentOS 7 on your device or VM. Visit the ISO details page for information about this image. 
+- Bond interface setup now uses nmcli for better compatibility in the network based setup script.
+- Filebeat traffic for HH components now use a separate port. (5644) This will allow you to send beats to the default port (5044) and choose how you want to secure it. Instructions on using the existing cert are here.
+
 ## Hybrid Hunter 1.0.8
 
 ### Changes:
