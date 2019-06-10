@@ -1,4 +1,4 @@
-## Hybrid Hunter Alpha 1.1.0
+## Hybrid Hunter Alpha 1.1.0 - In Development
 
 ### Changes:
 - Alpha is here!!
