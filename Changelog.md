@@ -1,11 +1,14 @@
-## Hybrid Hunter Alpha 1.1.0 - In Development
+## Hybrid Hunter Alpha 1.1.0
 
 ### Changes:
 - Alpha is here!!
-- There is a new PCAP interface called sensoroni. Pivoting is done via kibana. See details here.
-- We now have an ISO that partitions and installs CentOS 7 on your device or VM. Visit the ISO details page for information about this image. 
+- There is a new PCAP interface called [Sensoroni](https://github.com/sensoroni/sensoroni). Pivoting is done via Kibana. See details here 
 - Bond interface setup now uses nmcli for better compatibility in the network based setup script.
-- Filebeat traffic for HH components now use a separate port. (5644) This will allow you to send beats to the default port (5044) and choose how you want to secure it. Instructions on using the existing cert are here.
+- Filebeat traffic for HH components now use a separate port. (5644) This will allow you to send beats to the default port (5044) and choose how you want to secure it. It is still recommended to use full SSL via filebeat and if you already have this set up you will need to change to port 5044. We will continue to refine this in future vesrions.
+- Authentication is now enabled by default for all the web based components. There will be some major changes before we get to beta in how authentication in general is handled due to Elastic "Features" and other components.
+- Add users to the web interface via so-user-add and follow the prompts.
+- Bro 2.6.2.
+- All docker images were updated to reflect Alpha status.
 
 ## Hybrid Hunter 1.0.8
 
