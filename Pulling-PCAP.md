@@ -12,7 +12,7 @@ Refresh this page after a few seconds and you should see:
  
 [[images/sensoroni_default.png|alt=Jobdefault]]  
 
-You can now expand and collapse and switch between HEX and ASCI.  
+You can now switch between HEX and ASCII and expand the results.  
 
 # Searching and Saving PCAP manually
 
