@@ -5,7 +5,7 @@ PCAP is now available via pivot from Kibana to Sensoroni. Pivoting to PCAP from 
 screenshot
 
 
-This will launch a new browser that will send you to Sensoroni. You should end up on a screen that looks like this:
+This will launch a new browser tab that will send you to Sensoroni. You should end up on a screen that looks like this:
 
 
 The interface gives you the ability to choose how you would like to review the PCAP.   
