@@ -8,9 +8,11 @@ This will launch a new browser tab that will send you to Sensoroni. You should e
 
 [[images/sensoroni_job.png|alt=Job]]  
 
-The interface gives you the ability to choose how you would like to review the PCAP.   
-
+Refresh this page after a few seconds and you should see:
+ 
 [[images/sensoroni_default.png|alt=Jobdefault]]  
+
+You can now expand and collapse and switch between HEX and ASCI.  
 
 # Searching and Saving PCAP manually
 
