@@ -12,7 +12,7 @@
 - All docker images were updated to reflect Alpha status.
 - Disabled DEBUG logging on a lot of components to reduce space usage.
 - Added a rule update cron job so the master pulls new rules down every day at 7AM UTC.
-- You can now manually run a rule update using the `so-ruleupdate` command.
+- You can now manually run a rule update using the `so-rule-update` command.
 
 ## Hybrid Hunter 1.0.8
 
