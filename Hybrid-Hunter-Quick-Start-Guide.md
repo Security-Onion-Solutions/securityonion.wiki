@@ -1,4 +1,4 @@
-This is a quick start guide to getting your HH configured with all components once you complete the install. For detailed install instructions please go here:
+This is a quick start guide to getting your HH configured with all components once you complete the install. 
 
 After the install is complete:
 
