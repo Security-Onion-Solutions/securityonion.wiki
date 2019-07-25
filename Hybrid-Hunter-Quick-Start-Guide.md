@@ -20,7 +20,7 @@ Run the Osquery setup
 
 It will give you a password to log in with. It is recommended that you change this password inside the Fleet interface.
 
-Log into the hive:  
+Log into TheHive:  
 `hiveadmin`
 `hivechangeme`
 
