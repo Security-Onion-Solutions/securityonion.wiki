@@ -2,8 +2,11 @@ This is a quick start guide to getting your HH configured with all components on
 
 After the install is complete:
 
-Allow the analyst for your IP or range. This process can take up to a minute if a highstate on the master is already running. All firewall rules for the entire deployment are managed at the master level. Run the command below and select the analyst role:      
-`sudo so-allow`
+Allow the analyst for your IP or range. This process can take up to a minute if a highstate on the master is already running. All firewall rules for the entire deployment are managed at the master level. Run the command below and select the analyst role:    
+  
+`sudo so-allow`  
+
+[[images/so_allow.png|alt=so_allow]] 
 
 Introduced in Alpha 1.1.0 is basic auth for the web interface. This is only temporary as we will be re-vamping authentication in beta. Some components have their own authentication so basic auth is disabled for those tools. (Hive, Grafana, etc) . 
 
