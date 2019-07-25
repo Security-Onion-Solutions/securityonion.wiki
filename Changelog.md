@@ -1,7 +1,7 @@
 ## Hybrid Hunter Alpha 1.1.0
 
 ### Changes:
-- Alpha is here!! Check out the [[Hyrbrid Hunter Quick Start Guide|Hybrid-Hunter-Quick-Start-Guide]]
+- Alpha is here!! Check out the [[Hybrid Hunter Quick Start Guide|Hybrid-Hunter-Quick-Start-Guide]]
 - There is a new PCAP interface called [Sensoroni](https://github.com/sensoroni/sensoroni). Pivoting is done via Kibana. See details [[here|Pulling-PCAP]]. 
 - Bond interface setup now uses `nmcli` for better compatibility in the network based setup script.
 - Filebeat traffic for HH components now use a separate port (5644). This will allow you to send Beats to the default port (5044) and choose how you want to secure it. It is still recommended to use full SSL via Filebeat and if you already have this set up you will need to change to port 5044. We will continue to refine this in future versions.
