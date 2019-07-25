@@ -2,17 +2,17 @@
 
 ### Changes:
 - Alpha is here!!
-- There is a new PCAP interface called [Sensoroni](https://github.com/sensoroni/sensoroni). Pivoting is done via Kibana. See details here 
+- There is a new PCAP interface called [Sensoroni](https://github.com/sensoroni/sensoroni). Pivoting is done via Kibana. See details [[here|Pulling-PCAP]]. 
 - Bond interface setup now uses nmcli for better compatibility in the network based setup script.
 - Filebeat traffic for HH components now use a separate port. (5644) This will allow you to send beats to the default port (5044) and choose how you want to secure it. It is still recommended to use full SSL via filebeat and if you already have this set up you will need to change to port 5044. We will continue to refine this in future vesrions.
 - Authentication is now enabled by default for all the web based components. There will be some major changes before we get to beta in how authentication in general is handled due to Elastic "Features" and other components.
-- Add users to the web interface via so-user-add and follow the prompts.
-- so-allow now exits to make your life easier.
+- Add users to the web interface via `so-user-add` and follow the prompts.
+- `so-allow` now exits to make your life easier.
 - Bro 2.6.2.
 - All docker images were updated to reflect Alpha status.
 - Disabled DEBUG logging on a lot of components to reduce space usage.
 - Added a rule update cron job so the master pulls new rules down every day at 7am UTC.
-- You can now manually run a rule update using the so-ruleupdate command.
+- You can now manually run a rule update using the `so-ruleupdate` command.
 
 ## Hybrid Hunter 1.0.8
 
