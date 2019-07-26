@@ -1,3 +1,13 @@
+### Q. I don't have DNS name resolution in my environment. Will this cause problems with the installer?  
+A. We utilize strict SSL to help keep HH secure and due to that we require name resolution. In order for the master install to work correctly without DNS make sure your hosts file looks like the following:
+
+```
+127.0.0.1   hybridhunter hybridhunter.localdomain localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+```
+
+It is imperative that hostname.localdomain is included in this hosts entry for the install to complete properly. 
+
 
 ### Q. How do I allow access to my Kibana instance running on the master?  
 A. To enable access on the master to Kibana, simply run the following command:  
