@@ -2,7 +2,7 @@
 A. We utilize strict SSL to help keep HH secure and due to that we require name resolution. In order for the master install to work correctly without DNS make sure your hosts file looks like the following:
 
 ```
-127.0.0.1   hybridhunter hybridhunter.localdomain localhost localhost.localdomain localhost4 localhost4.localdomain4
+127.0.0.1   YOURHOSTNAME YOURHOSTNAME.localdomain localhost localhost.localdomain localhost4 localhost4.localdomain4
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
 ```
 
