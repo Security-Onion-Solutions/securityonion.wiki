@@ -1,3 +1,11 @@
+## Hybrid Hunter Alpha 1.1.1
+
+### Changes:
+- Fix bro packet loss calculation so the grafana graph displays correctly.  
+- Update to the latest sensoroni so that jobs page now refreshes when the job is complete. 
+- Fix parsing for IDS events.
+- Add OSquery visualization to the indicators dashboard in Kibana.
+
 ## Hybrid Hunter Alpha 1.1.0
 
 ### Changes:
