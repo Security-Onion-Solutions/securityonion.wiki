@@ -11,7 +11,20 @@ The current ISO image installs a base install of CentOS 7 and still requires int
 - Forces the creation of an admin user and disables the default account.
 
 ## Requirements
-- At least 40GB of space.
+
+Evaluation Mode:
+
+- Minimum 12GB of RAM
+- Minimum 4 CPU cores
+- Minimum 2 NICs
+- Minimum 40GB storage space
+
+Distributed:
+
+- Minimum 8GB of RAM per VM
+- Minimum 4 CPU cores per VM
+- Minimum 2 NICs for forward nodes
+- Minimum 40GB storage space
 
 ## Version 1.1.1
 https://github.com/Security-Onion-Solutions/securityonion-hh-iso/releases/download/HH1.1.1/HH-1.1.1-10.iso
