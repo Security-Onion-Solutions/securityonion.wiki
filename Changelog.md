@@ -1,10 +1,22 @@
 ## Hybrid Hunter Alpha 1.1.1
 
 ### Changes:
-- Fix bro packet loss calculation so the grafana graph displays correctly.  
-- Update to the latest sensoroni so that jobs page now refreshes when the job is complete. 
-- Fix parsing for IDS events.
-- Add OSquery visualization to the indicators dashboard in Kibana.
+
+- Alpha 2 is here!
+- Suricata 4.1.5.  
+- Bro/Zeek 2.6.4.  
+- TheHive 3.4.0 (Includes ES 6.8.3 for TheHive only).
+- Fixed Bro/Zeek packet loss calculation for Grafana.
+- Updated to latest Sensoroni which includes websockets support for job status updates without having to refresh the page.
+- NIDS and HIDS dashboard updates.
+- Playbook and ATT&CK Navigator features are now included.
+- Filebeat now logs to a file, instead of stdout.
+- Elastalert has been updated to use Python 3 and allow for use of custom alerters.  
+- Moved Bro/Zeek log parsing from Logstash to Elasticsearch Ingest for higher performance and lower memory usage!
+- Several changes to the setup script have been made to improve stability of the setup process:  
+  - Setup now modifies your hosts file so that the install works better in environments without DNS.  
+  - You are now prompted for setting a password for the socore user.  
+  - The install now forces a reboot at the end of the install. This fixes an issue with some of the Docker containers being in the wrong state from a manual reboot. Manual reboots are fine after the initial reboot.
 
 ## Hybrid Hunter Alpha 1.1.0
 
