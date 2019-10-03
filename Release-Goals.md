@@ -5,10 +5,10 @@ These are our current milestones that need to be completed before we can move fo
 - Upgrade Process for simple updates - **Complete**
 - Wazuh support including dedicated nodes for large endpoint implementations
 - Full grid monitoring with Grafana/Telegraf - **Complete**
-- PCAP API for PCAP retreival
+- PCAP API for PCAP retreival **Complete**
 - Conversion process for existing installs with rollback
 - Multi-Factor authentication for Kibana
-- Basic management tools for users and firewalls
+- Basic management tools for users and firewalls **Complete**
 
 # Beta
 - Sguil/Squert solution
