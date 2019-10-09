@@ -34,7 +34,7 @@ Password: `hivechangeme`
 
 ### Playbook
 
-If you enabled Playbook during setup, you can now access it by navigating to: https://MASTER/playbook and login with the following credentials:
+If you enabled Playbook during setup, you can now access it by navigating to: https://MASTERSERVER/playbook and login with the following credentials:
 
 Username: `analyst`   
 Password: `changeme`
