@@ -13,8 +13,9 @@ Introduced in Alpha 1.1.0 is basic auth for the web interface. This is only temp
 Add a user for auth to the web UI:   
 `sudo so-user-add USERNAME`
 
-Configure Osquery
+### Configure Osquery
 Make sure you have DNS for this. You can use IP but I would highly recommend DNS.
+
 Allow the range of your endpoints:  
 `sudo so-allow` 
 
@@ -24,8 +25,16 @@ Run the Osquery setup. This will create the packages needed for installing your 
 
 It is recommended that you change this password inside the Fleet interface.
 
+### TheHive
+
 Log into TheHive and add a user or change the admin account https://MASTERSERVER/thehive:  
   
-`hiveadmin`  
-`hivechangeme`
+Username: `hiveadmin`  
+Password: `hivechangeme`
 
+### Playbook
+
+If you enabled Playbook during setup, you can now access it by navigating to: https://MASTER/playbook and login with the following credentials:
+
+Username: `analyst`   
+Password: `changeme`
