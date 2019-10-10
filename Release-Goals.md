@@ -16,7 +16,7 @@ These are our current milestones that need to be completed before we can move fo
 - Single Sign On
 - Full documentation of platform including how to customize
 - Advanced File Analysis with improved file extraction and Strelka support
-- Basic web interface for Management
+- Basic web interface for Management / API
 - Isolated network install capability aka ISO version **In Progress**
 - CentOS 8 
 - Podman support
