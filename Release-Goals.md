@@ -18,3 +18,5 @@ These are our current milestones that need to be completed before we can move fo
 - Advanced File Analysis with improved file extraction and Strelka support
 - Basic web interface for Management
 - Isolated network install capability aka ISO version **In Progress**
+- CentOS 8 
+- Podman support
