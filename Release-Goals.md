@@ -13,6 +13,7 @@ These are our current milestones that need to be completed before we can move fo
 - Conversion process for existing installs with rollback
 - Wazuh support including dedicated nodes for large endpoint implementations **In Progress**
 - Multi-Factor authentication for Web Apps
+- Single Sign On
 - Full documentation of platform including how to customize
 - Advanced File Analysis with improved file extraction and Strelka support
 - Basic web interface for Management
