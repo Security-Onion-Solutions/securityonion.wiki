@@ -28,8 +28,8 @@ Distributed:
 
 ## Version 1.1.1
 
-[[ISO Download|https://github.com/Security-Onion-Solutions/securityonion-hh-iso/releases/download/HH1.1.1/HH-1.1.1-10.iso]]  
-MD5: 49ee8bf19d2e72276aca005b1d611f48
+[[ISO Download|https://github.com/Security-Onion-Solutions/securityonion-hh-iso/releases/download/HH1.1.2/HH-1.1.2-2.iso]]  
+MD5 (HH-1.1.2-2.iso) = abbbae7b40a50623546ed3d7f8cda0ec
 
 ## Login Information
 Username:
