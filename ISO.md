@@ -26,7 +26,7 @@ Distributed:
 - Minimum 2 NICs for forward nodes
 - Minimum 40GB storage space
 
-## Version 1.1.1
+## Version 1.1.2
 
 [[ISO Download|https://github.com/Security-Onion-Solutions/securityonion-hh-iso/releases/download/HH1.1.2/HH-1.1.2-2.iso]]  
 MD5 (HH-1.1.2-2.iso) = abbbae7b40a50623546ed3d7f8cda0ec
