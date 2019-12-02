@@ -3,6 +3,7 @@
 ### Changes:
 
 - Overhaul of the setup script to support both ISO and network based setups.
+- Python 3 is now default. 
 
 
 ## Hybrid Hunter Alpha 1.1.2
