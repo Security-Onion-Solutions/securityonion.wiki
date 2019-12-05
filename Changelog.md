@@ -12,6 +12,9 @@
   - Bulk enable / disable plays from the webui . 
   - Updated sigmac mapping template & configuration (backend is now `elastalert`) . 
   - Updated TheHive alerts formatting . 
+- OS patch scheduling:
+  - During setup, choose between auto, manual, or scheduled OS patch interval
+  - For scheduled, create a new or import an existing named schedule
 
 
 ## Hybrid Hunter Alpha 1.1.2
