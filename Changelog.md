@@ -4,6 +4,14 @@
 
 - Overhaul of the setup script to support both ISO and network based setups.
 - Python 3 is now default. 
+- Cortex installed and integrated with TheHive. 
+- Switched to using vanilla Kolide Fleet and upgraded to latest version (2.4) .  
+- Playbook changes:
+  - Now preloaded with Plays generated from Sysmon Sigma signatures in the [Sigma community repo](https://github.com/Neo23x0/sigma/tree/master/rules/windows/sysmon).  
+  - New update script that updates / pulls in new Sigma signatures from the community repo .
+  - Bulk enable / disable plays from the webui . 
+  - Updated sigmac mapping template & configuration (backend is now `elastalert`) . 
+  - Updated TheHive alerts formatting . 
 
 
 ## Hybrid Hunter Alpha 1.1.2
