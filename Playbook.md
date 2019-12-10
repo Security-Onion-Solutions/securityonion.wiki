@@ -30,9 +30,20 @@ Password: `changeme`
 
 To create a new play, click on the `New Play` link in the upper right of the UI. Paste the Sigma signature into the `Sigma` field and then click `Create`. You will be redirected to the Playbook homepage and should see your newly created Play at the very top of the listing.
 
-## Sigma Support
+## Putting a Play into Production
+
+When you are ready to start alerting on your Play, change the `Status` of the play to `Active`. This will create TheHive case template & the ElastAlert config. When results are found, an alert is created in TheHive - this alert will be linked to the Play as well as the case template.
+
+## Misc Notes
+
+Every 5 minutes, `so-playbook-sync` runs. This script queries Playbook for all `active` plays, and then checks to make sure that there is an Elastalert config & TheHive case template for each play. It also runs through the same process for `inactive` plays.
 
 Sigma support currently extends to the following logsources in Security Onion:   
 -osquery   
 -network (via bro logs)   
 -Windows Eventlogs (via Winlogbeat)
+
+## Quick test
+
+Import the following Sigma and enable the Play - it alerts on `bro_http` events, so expect to get a number of alerts in TheHive.
+
