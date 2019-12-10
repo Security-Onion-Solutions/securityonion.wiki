@@ -3,7 +3,8 @@
 ### Changes:
 
 - Overhaul of the setup script to support both ISO and network based setups.
-- Python 3 is now default. 
+- Python 3 is now default.
+- Fix Filebeat from restarting every check in due to x509 refresh issue. 
 - Cortex installed and integrated with TheHive. 
 - Switched to using vanilla Kolide Fleet and upgraded to latest version (2.4) .  
 - Playbook changes:
