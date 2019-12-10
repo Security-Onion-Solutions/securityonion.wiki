@@ -52,3 +52,5 @@ Sigma support currently extends to the following logsources in Security Onion:
 
 Import the following Sigma and enable the Play - it alerts on `bro_http` events, so expect to get a number of alerts in TheHive.
 
+https://gist.github.com/defensivedepth/3b0656569a797d86eb04068b5546b78c
+
