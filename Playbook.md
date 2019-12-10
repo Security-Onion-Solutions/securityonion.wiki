@@ -1,12 +1,12 @@
 ## Overview
 
-Playbook is a web application that allows you to create Detection Playbooks, which itself consists of individual plays. These plays are self-contained and describe the different aspects around the particular detection strategy.
+Playbook is a web application that allows you to create Detection Playbooks, which itself consists of individual `plays`. These plays are fully self-contained and describe the different aspects around the particular detection strategy.
 
 The key components of a play are: 
 
 1) Objective & Context - what exactly are we trying to accomplish and why 
 
-2) What are the follow-up actions required to validate when results are seen
+2) What are the follow-up actions required to validate and/or remediate when results are seen
 
 3) The actual query needed to implement the play's objective. In our case, the ElastAlert / Elasticsearch configuration.
 
@@ -23,6 +23,11 @@ The final piece to Playbook is automation. Once a Play is made `active`, the fol
 You can access Playbook by navigating to: https://MASTER/playbook and login with the following credentials:
 
 Username: `analyst`  
+Password: `changeme`
+
+If you need administrator access to Playbook, you can login with the following credentials - however, the Playbook UI is designed to be used with a user that has an `analyst` role - using an `admin` account will be very confusing to newcomers to Playbook, since many of the fields will now be shown and editable - it will look much more cluttered. 
+
+Username: `admin`  
 Password: `changeme`
 
 
