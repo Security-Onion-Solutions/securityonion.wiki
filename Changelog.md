@@ -3,6 +3,7 @@
 ### Changes:
 
 - Overhaul of the setup script to support both ISO and network based setups.
+- ISO will now boot properly from a USB stick.
 - Python 3 is now default.
 - Fix Filebeat from restarting every check in due to x509 refresh issue. 
 - Cortex installed and integrated with TheHive. 
