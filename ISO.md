@@ -17,7 +17,7 @@ Evaluation Mode:
 - Minimum 12GB of RAM
 - Minimum 4 CPU cores
 - Minimum 2 NICs
-- Minimum 40GB storage space
+- Minimum 100GB storage space
 
 Distributed:
 
@@ -26,10 +26,13 @@ Distributed:
 - Minimum 2 NICs for forward nodes
 - Minimum 40GB storage space
 
-## Version 1.1.2
+## Version 1.1.3
 
-[[ISO Download|https://github.com/Security-Onion-Solutions/securityonion-hh-iso/releases/download/HH1.1.2/HH-1.1.2-2.iso]]  
-MD5 (HH-1.1.2-2.iso) = abbbae7b40a50623546ed3d7f8cda0ec
+[HH1.1.3-20.iso](https://github.com/Security-Onion-Solutions/securityonion-hh-iso/releases/download/HH1.1.3/HH-1.1.3-20.iso)  
+MD5: 5A97980365A2A63EBFABB8C1DEB32BB6  
+SHA1: 2A780B41903D907CED91D944569FD24FC131281F  
+SHA256: 56FA65EB5957903B967C16E792B17386848101CD058E0289878373110446C4B2
+
 
 ## Login Information
 Username:
