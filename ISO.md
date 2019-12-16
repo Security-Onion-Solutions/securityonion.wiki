@@ -41,3 +41,8 @@ Username:
 Password:
 `V@daL1aZ`
 
+## Instructions
+* Download the ISO image and verify using one or more of the checksums above.
+* Boot the ISO in a machine that meets the minimum hardware specs listed above.
+* Follow the prompts to complete the installation and reboot.
+* Proceed to the [Quick Start Guide](Hybrid-Hunter-Quick-Start-Guide).
