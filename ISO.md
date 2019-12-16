@@ -44,5 +44,7 @@ Password:
 ## Instructions
 * Download the ISO image and verify using one or more of the checksums above.
 * Boot the ISO in a machine that meets the minimum hardware specs listed above.
-* Follow the prompts to complete the installation and reboot.
+* Follow the prompts to complete the installation and reboot.  
+* Login using the credentials above.
+* Follow the prompts to configure your system.
 * Proceed to the [Quick Start Guide](Hybrid-Hunter-Quick-Start-Guide).
