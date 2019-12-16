@@ -8,7 +8,7 @@ https://github.com/TheHive-Project/Cortex
 In Security Onion: Hybrid Hunter, Cortex is set up with two default organizations:
 
 `cortex` - This is a default organization that is created by Cortex for overall management.   
-`SecurityOnion` - This is an organization that we create to enabled analyzers by default and provide integration with TheHive.   
+`SecurityOnion` - This is an organization that we create to enable analyzers by default and provide integration with TheHive.   
 
 It is always recommended that you create your own organization, but the provided organizations should work for testing.
 
