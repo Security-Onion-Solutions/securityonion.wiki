@@ -1,3 +1,14 @@
+## Hybrid Hunter Alpha 1.1.4 - Feature Parity Release
+
+### Changes:
+
+- 
+- New SO Start | Stop | Restart scripts for all components (eg. `so-playbook-restart`)
+- BPF support for Suricata (NIDS), Steno (PCAP) & Zeek ([Docs](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/BPF))
+- Updated Domain Stats & Frequency Server containers to Python3 & created new Salt states for them
+
+
+
 ## Hybrid Hunter Alpha 1.1.3
 
 ### Changes:
