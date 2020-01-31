@@ -43,14 +43,16 @@ When you are ready to start alerting on your Play, change the `Status` of the pl
 
 Every 5 minutes, `so-playbook-sync` runs. This script queries Playbook for all `active` plays, and then checks to make sure that there is an Elastalert config & TheHive case template for each play. It also runs through the same process for `inactive` plays.
 
-Sigma support currently extends to the following logsources in Security Onion:   
--osquery   
--network (via bro logs)   
--Windows Eventlogs (via Winlogbeat)
-
 ## Quick test
 
 Import the following Sigma and enable the Play - it alerts on `bro_http` events, so expect to get a number of alerts in TheHive.
 
 https://gist.github.com/defensivedepth/3b0656569a797d86eb04068b5546b78c
 
+
+## Log Sources
+
+Sigma support currently extends to the following logsources in Security Onion  
+-osquery   
+-network (via bro logs)   
+-Windows Eventlogs (via Winlogbeat)
