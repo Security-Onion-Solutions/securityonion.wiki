@@ -2,7 +2,11 @@
 
 ### Changes:
 
-- 
+- New Logstash pipeline setup. Now uses multiple pipelines.
+- New Master + Search node type and well as a Heavy Node type in the install. 
+- Change all nodes to point to the docker registry on the Master. This cuts down on the calls to dockerhub.
+- Zeek 3.0.1
+- Elastic 6.8.6
 - New SO Start | Stop | Restart scripts for all components (eg. `so-playbook-restart`)
 - BPF support for Suricata (NIDS), Steno (PCAP) & Zeek ([Docs](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/BPF))
 - Updated Domain Stats & Frequency Server containers to Python3 & created new Salt states for them
