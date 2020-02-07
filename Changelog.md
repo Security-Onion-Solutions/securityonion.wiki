@@ -10,6 +10,8 @@
 - New SO Start | Stop | Restart scripts for all components (eg. `so-playbook-restart`)
 - BPF support for Suricata (NIDS), Steno (PCAP) & Zeek ([Docs](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/BPF))
 - Updated Domain Stats & Frequency Server containers to Python3 & created new Salt states for them
+- Added so-status script which gives an easy to read look at container status
+- Added new in-house auth method [Security Onion Auth](https://github.com/Security-Onion-Solutions/securityonion-auth)
 
 
 
