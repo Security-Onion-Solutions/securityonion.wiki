@@ -12,6 +12,7 @@
 - Updated Domain Stats & Frequency Server containers to Python3 & created new Salt states for them
 - Added so-status script which gives an easy to read look at container status
 - Added new in-house auth method [Security Onion Auth](https://github.com/Security-Onion-Solutions/securityonion-auth)
+- Manage threshold.conf for Suricata using the thresholding pillar
 
 
 
