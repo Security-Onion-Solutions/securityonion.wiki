@@ -13,6 +13,10 @@
 - Added so-status script which gives an easy to read look at container status
 - Added new in-house auth method [Security Onion Auth](https://github.com/Security-Onion-Solutions/securityonion-auth)
 - Manage threshold.conf for Suricata using the thresholding pillar
+- The ISO now includes all the docker containers for faster install speeds.
+- You now set the password for the onion account during the iso install. This account is temporary and will be removed after so-setup. 
+- Updated Helix parsers for better compatibility.
+- Updated telegraf docker to include curl and jq.
 
 
 
