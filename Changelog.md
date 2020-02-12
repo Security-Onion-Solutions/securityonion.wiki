@@ -17,6 +17,7 @@
 - You now set the password for the onion account during the iso install. This account is temporary and will be removed after so-setup. 
 - Updated Helix parsers for better compatibility.
 - Updated telegraf docker to include curl and jq.
+- CVE-2020-0601 Zeek Detection Script. 
 
 
 
