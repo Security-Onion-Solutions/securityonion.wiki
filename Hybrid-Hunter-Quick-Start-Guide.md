@@ -8,10 +8,7 @@ Allow the analyst for your IP or range. This process can take up to a minute if 
 
 [[images/so_allow.png|alt=so_allow]] 
 
-Introduced in Alpha 1.1.0 is basic auth for the web interface. This is only temporary as we will be re-vamping authentication in beta. Some components have their own authentication so basic auth is disabled for those tools. (Hive, Grafana, etc) . 
-
-Add a user for auth to the web UI:   
-`sudo so-user-add USERNAME`
+Once `so-allow` has completed, you should be able to open your browser and connect to your Hybrid Hunter installation.  Once you reach the main web page, you will some links across the top.  Some of these components have their own authentication and you can find their default creds below.  For others like Kibana and Sensoroni, we have a new auth component.  The first time you try to authenticate, it will prompt you to create a new account.  Create the new account and then login with that new account.  You can also click `Create New User` in the top left of the main page.
 
 ### Configure Osquery
 Make sure you have DNS for this. You can use IP but I would highly recommend DNS.
@@ -24,6 +21,11 @@ Run the Osquery setup. This will create the packages needed for installing your 
 `sudo sh /opt/so/conf/fleet/so-fleet-setup.sh <MASTER DNS NAME> admin@myorg.com`
 
 It is recommended that you change this password inside the Fleet interface.
+
+### Grafana
+
+Username: `admin`  
+Password: `augusta`
 
 ### TheHive
 
