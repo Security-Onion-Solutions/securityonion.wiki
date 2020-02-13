@@ -6,8 +6,8 @@ To activate TheHive, run the following command on your master after your normal 
 
 Next connect to your https://YOURMASTER and select TheHive link. Log in with the default credentials and change your password for the admin account:
 
-`username: hiveadmin`  
-`password: hivechangeme`
+Username: `hiveadmin`  
+Password: `hivechangeme`
 
 In Kibana you can add events by clicking on the scripted field. This will use the API to add this new event.
 
