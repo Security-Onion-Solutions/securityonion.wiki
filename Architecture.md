@@ -7,7 +7,7 @@ A forward node consists of all the sensor components to monitor the network. Cur
 - Google Stenographer
 - Filebeat
 
-### Storage Node
+### Search Node (formerly known as Storage Node)
 - Logstash for Parsing and Indexing
 - Elastic Search
   
