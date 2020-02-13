@@ -2,10 +2,10 @@
 To access Grafana, navigate to: `https://<masterserver>/grafana`.
 
 Enter the following credentials:
-```
-username: admin
-password: augusta
-```
+
+Username: `admin`  
+Password: `augusta`
+
 If you want to change this password you can modify the following on the master:
 ```
 /opt/so/saltstack/salt/common/init.sls line 379:
