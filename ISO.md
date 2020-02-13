@@ -2,8 +2,9 @@
 
 The current ISO image installs a base install of CentOS 7 and still requires internet access to download the proper docker containers. Here is a list of advantages of installing via ISO:
 
-- All CentOS 7 updates as of December 9th 2019.
+- All CentOS 7 updates as of February 2020.
 - Includes Docker, Salt, and Wazuh reducing overall install time.
+- All docker containers are now in the image to reduce the need to pull them from the internet.
 - Will detect multiple drives and you can choose which one to assign as /nsm.
 - The tmp directory is a dedicated partition and is mounted noexec.
 - Local firewall only allows ssh connections until install is completed.
@@ -26,25 +27,18 @@ Distributed:
 - Minimum 2 NICs for forward nodes
 - Minimum 40GB storage space
 
-## Version 1.1.3
+## Version 1.1.4
 
-[HH1.1.3-21.iso](https://github.com/Security-Onion-Solutions/securityonion-hh-iso/releases/download/HH1.1.3/HH-1.1.3-21.iso)  
-MD5: 0FDACF6A2BB63B390C4D7FA46CCA3AA5  
-SHA1: 20506D5C535CF5D0E2F7440C8ACBE9D318049B7D  
-SHA256: EAEE7DC173F0E91BED43BDA13A84A20167975B5F7BD6598BE2D434AB29EAC51B
+[HH1.1.4-44.ISO](https://download.securityonion.net/file/Hybrid-Hunter/HH-1.1.4-44.iso)  
 
-
-## Login Information
-Username:
-`onion`
-
-Password:
-`V@daL1aZ`
+MD5: C881536D55C5791F69596E474513E953
+SHA1: 1CF503A46279EDDC5C84AA9F02167839004E7723
+SHA256: F5C2FB52DFD314540019953BFE1960AF130AB09CD75E60E66CAA122DAD4DA414 
 
 ## Instructions
 * Download the ISO image and verify using one or more of the checksums above.
 * Boot the ISO in a machine that meets the minimum hardware specs listed above.
 * Follow the prompts to complete the installation and reboot.  
-* Login using the credentials above.
+* Login using the user onion and the password you set.
 * Follow the prompts to configure your system.
 * Proceed to the [Quick Start Guide](Hybrid-Hunter-Quick-Start-Guide).
