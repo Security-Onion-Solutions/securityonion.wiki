@@ -14,7 +14,8 @@ It is always recommended that you create your own organization, but the provided
 
 You can log in to Cortex with the default Cortex administrator account and password:
 
-`cortexadmin/cortexchangeme`
+Username: `cortexadmin`  
+Password: `cortexchangeme`
 
 After logging in, change the password for the superadmin (`cortexadmin`) account, and configure a password for the `soadmin` account (`SecurityOnion` organization).
 
