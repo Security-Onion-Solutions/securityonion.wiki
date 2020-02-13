@@ -17,10 +17,10 @@ sudo so-allow
 ```
 
 ### Q. How do I restart filebeat on a sensor?  
-A. Run the following commands:  
+A. Run the following command:  
 
 ```
-sudo docker stop so-filebeat && sudo salt-call state.apply filebeat
+sudo so-filebeat-restart
 ```
 
 ### Q. I get the following error: Rendering SLS 'base:ssl' failed: Jinja variable 'dict object' has no attribute u'mymaster'
