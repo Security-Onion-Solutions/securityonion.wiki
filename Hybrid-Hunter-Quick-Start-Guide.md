@@ -8,7 +8,7 @@ Allow the analyst for your IP or range. This process can take up to a minute if 
 
 [[images/so_allow.png|alt=so_allow]] 
 
-Once `so-allow` has completed, you should be able to open your browser and connect to your Hybrid Hunter installation.  Once you reach the main web page, you will some links across the top.  Some of these components have their own authentication and you can find their default creds below.  For others like Kibana and Sensoroni, we have a new auth component.  The first time you try to authenticate, it will prompt you to create a new account.  Create the new account and then login with that new account.  You can also click `Create New User` in the top left of the main page.
+Once `so-allow` has completed, you should be able to open your browser and connect to your Hybrid Hunter installation.  Once you reach the main web page, you will see some links across the top.  Some of these components have their own authentication and you can find their default creds below.  For others like Kibana and Sensoroni, we have a new auth component.  The first time you try to authenticate, it will prompt you to create a new account.  Create the new account and then login with that new account.  You can also click `Create New User` in the top left of the main page.
 
 ### Configure Osquery
 Make sure you have DNS for this. You can use IP but I would highly recommend DNS.
