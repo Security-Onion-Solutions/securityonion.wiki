@@ -8,7 +8,7 @@ This will launch a new browser tab that will send you to Sensoroni. You should e
 
 [[images/sensoroni_job.png|alt=Job]]  
 
-Refresh this page after a few seconds and you should see:
+After a few seconds you should see the packet data:
  
 [[images/sensoroni_default.png|alt=Jobdefault]]  
 
