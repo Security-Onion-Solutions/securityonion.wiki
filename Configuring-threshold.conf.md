@@ -1,4 +1,4 @@
-New, in the 1.1.4 Feature Parity release of Hybrid Hunter, is the ability to manage threshold.conf for Suricata using Saltstack pillars. The format of the pillar file can be see below, as well as in `/opt/so/saltstack/pillar/thresholding/pillar.usage` and `/opt/so/saltstack/pillar/thresholding/pillar.example`
+New, in the 1.1.4 Feature Parity release of Hybrid Hunter, is the ability to manage threshold.conf for Suricata using Saltstack pillars. The format of the pillar file can be seen below, as well as in `/opt/so/saltstack/pillar/thresholding/pillar.usage` and `/opt/so/saltstack/pillar/thresholding/pillar.example`
 
 Usage:
 
