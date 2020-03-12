@@ -2,7 +2,7 @@ This is a quick start guide to getting your HH configured with all components on
 
 **After the install is complete:**
 
-Allow the analyst for your IP or range. This process can take up to a minute if a highstate on the master is already running. All firewall rules for the entire deployment are managed at the master level. Run the command below and select the analyst role:    
+Allow the analyst for your IP or range. This process can take up to a minute if a highstate on the master is already running. All firewall rules for the entire deployment are managed on the master. Run the command below and select the analyst role:    
   
 `sudo so-allow`  
 
