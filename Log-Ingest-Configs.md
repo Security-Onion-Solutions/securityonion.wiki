@@ -9,9 +9,12 @@ WinLogbeat?
 **Logs:** Osquery
 
 ### Master
-
+**Pipeline:** ? [Fleet | Forward] --> Logstash [Master] --> ES Ingest [S]  
+**Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
 
 ### Master + Search
+**Pipeline:** ? [Fleet | Forward] --> Logstash [M+S] --> ES Ingest [M+S]  
+**Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
 
 
 ### Heavy
