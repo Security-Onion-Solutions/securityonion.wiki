@@ -1,5 +1,5 @@
 ### Eval
-**Pipeline:** Filebeat --> ES Ingest  
+**Pipeline:** Filebeat [EVAL Node] --> ES Ingest [EVAL Node]   
 **Logs:** Zeek, Suricata, Wazuh, Fleet
 
 WinLogbeat?
