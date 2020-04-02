@@ -5,7 +5,7 @@
 WinLogbeat?
 
 ### Fleet Standalone
-**Pipeline:** Filebeat [Fleet Node] --> Logstash [M | M+S] --> ES Ingest [M | M+S]  
+**Pipeline:** Filebeat [Fleet Node] --> Logstash [M | M+S] --> ES Ingest [S | M+S]  
 **Logs:** Osquery
 
 ### Master
