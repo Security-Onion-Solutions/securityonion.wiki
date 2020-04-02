@@ -23,7 +23,7 @@ Allow the range of your endpoints:
 
 Run the Osquery setup. This will create the packages needed for installing your agents as well as create the admin user for use with Fleet:  
 
-`sudo sh /opt/so/conf/fleet/so-fleet-setup.sh <MASTER DNS NAME> admin@myorg.com`
+`sudo so-fleet-setup.sh admin@myorg.com`
 
 It is recommended that you change this password inside the Fleet interface.
 
