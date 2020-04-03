@@ -7,15 +7,18 @@
 **Logs:** Osquery
 
 ### Master
-**Pipeline:** ? [Fleet | Forward] --> Logstash [Master] --> ES Ingest [S]  
+**Pipeline:** Filebeat [Fleet | Forward] --> Logstash [Master] --> ES Ingest [S]  
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
 
 **WinLogbeat:** Winlogbeat [Windows Endpoint]--> Logstash [Master] --> ES Ingest [S]  
 **Logs:** WEL
 
 ### Master + Search
-**Pipeline:** ? [Fleet | Forward] --> Logstash [M+S] --> ES Ingest [M+S]  
+**Pipeline:** Filebeat [Fleet | Forward] --> Logstash [M+S] --> ES Ingest [M+S]  
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
+
+**Pipeline:** Filebeat [M+S] --> Logstash [M+S] --> ES Ingest [M+S]  
+**Logs:** Local Wazuh, Osquery/Fleet
 
 **WinLogbeat:** Winlogbeat [Windows Endpoint]--> Logstash [M+S] --> ES Ingest [M+S]  
 **Logs:** WEL
