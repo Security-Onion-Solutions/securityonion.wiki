@@ -9,18 +9,20 @@
 - The soremote account is now used to add nodes to the grid vs using socore. 
 - Community ID support for Zeek, osquery, and Suricata. You can now tie host events to connection logs!
 - Elastic 7.6.1 with ECS support.
+- Eval mode no longer uses Logstash for parsing (Filebeat -> ES Ingest)
 - Ingest node parsing for shipped osquery logs.
 - New set of Kibana dashboards that align with ECS.
-- Fleet standalone mode with improved api access.
+- Fleet standalone mode with improved API access.
 - Improved Fleet integration support.
-- Playbook now has full windows sigma community ruleset.
+- Playbook now has full Windows Sigma community ruleset.
 - Playbook stability enhancements.
-- Automatic sigma community rule updates.
+- Automatic Sigma community rule updates.
 - Zeek health check. Zeek will now auto restart if a worker crashes.
 - zeekctl is now managed by salt.
 - Grafana dashboard improvements and cleanup.
 - Moved logstash configs to pillars.
 - Salt logs moved to /opt/so/log/salt.
+- Strelka integrated for file-oriented detection/analysis at scale
 
 ### Known issues:
 
