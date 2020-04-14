@@ -2,11 +2,30 @@
 
 ### Changes:
 
-- Introduction of the Security Onion Console.
-- Once logged in you are directly taken to the SOC. 
-- Ability to list and delete users from the web ui.
-- Elastic 7 with full ECS support.
+- Introduction of the Security Onion Console. Once logged in you are directly taken to the SOC.
+- New authentication using Kratos.
+- During install you must specify how you would like to access the SOC ui. This is for strict cookie security.
+- Ability to list and delete web users from the SOC ui.
+- The soremote account is now used to add nodes to the grid vs using socore. 
+- Community ID support for Zeek, osquery, and Suricata. You can now tie host events to connection logs!
+- Elastic 7.6.1 with ECS support.
+- Ingest node parsing for shipped osquery logs.
 - New set of Kibana dashboards that align with ECS.
+- Fleet standalone mode with improved api access.
+- Improved Fleet integration support.
+- Playbook now has full windows sigma community ruleset.
+- Playbook stability enhancements.
+- Automatic sigma community rule updates.
+- Zeek health check. Zeek will now auto restart if a worker crashes.
+- zeekctl is now managed by salt.
+- Grafana dashboard improvements and cleanup.
+- Moved logstash configs to pillars.
+- Salt logs moved to /opt/so/log/salt.
+
+### Known issues:
+
+- Updating users via the SOC ui is known to fail. To change a user, delete the user and re-add them. 
+
  
 
 
