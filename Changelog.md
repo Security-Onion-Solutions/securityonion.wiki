@@ -1,3 +1,15 @@
+## Hybrid Hunter Beta 1.2.1 - Beta 1
+
+### Changes:
+
+- Introduction of the Security Onion Console.
+- Once logged in you are directly taken to the SOC. 
+- Ability to list and delete users from the web ui.
+- Elastic 7 with full ECS support.
+- New set of Kibana dashboards that align with ECS.
+ 
+
+
 ## Hybrid Hunter Alpha 1.1.4 - Feature Parity Release
 
 ### Changes:
