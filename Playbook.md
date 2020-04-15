@@ -33,7 +33,7 @@ Password: `changeme`
 
 ## Creating a new Play
 
-To create a new play, click on the `New Play` link in the upper right of the UI. Paste the Sigma signature into the `Sigma` field and then click `Create`. You will be redirected to the Playbook homepage and should see your newly created Play at the very top of the listing.
+To create a new play, click on the `Sigma Editor` menu link. Paste the Sigma signature into the `Sigma` field and then click `Create`. If successful, you will be redirected to the newly created Play.
 
 ## Putting a Play into Production
 
@@ -55,4 +55,4 @@ https://gist.github.com/defensivedepth/3b0656569a797d86eb04068b5546b78c
 Sigma support currently extends to the following logsources in Security Onion  
 -osquery   
 -network (via bro logs)   
--Windows Eventlogs (via Winlogbeat)
+-Windows Eventlogs + Sysmon (via osquery) 
