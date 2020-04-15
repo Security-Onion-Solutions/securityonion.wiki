@@ -16,7 +16,7 @@ Username: `admin`
 Password: `augusta`
 
 ### Configure Osquery
-Make sure you have DNS for this. You can use IP but I would highly recommend DNS.
+Make sure you have DNS for this. You can use IP but we would highly recommend DNS.
 
 Allow the range of your endpoints:  
 `sudo so-allow` 
@@ -40,3 +40,5 @@ If you enabled Playbook during setup, you can now access it by navigating to: ht
 
 Username: `analyst`   
 Password: `changeme`
+
+Refer to the [Playbook documentation](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Playbook) for further details.
