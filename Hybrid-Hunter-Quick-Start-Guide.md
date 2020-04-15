@@ -21,11 +21,13 @@ Make sure you have DNS for this. You can use IP but we would highly recommend DN
 Allow the range of your endpoints:  
 `sudo so-allow` 
 
-Run the Osquery setup. This will create the packages needed for installing your agents as well as create the admin user for use with Fleet:  
+Run the osquery setup. This will create the packages needed for installing your agents as well as create the admin user for use with Fleet:  
 
 `sudo so-fleet-setup admin@myorg.com`
 
 It is recommended that you change this password inside the Fleet interface.
+
+Refer to the [osquery documentation](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Osquery-with-Security-Onion) for further details.
 
 ### TheHive
 
