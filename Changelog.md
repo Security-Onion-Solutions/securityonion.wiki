@@ -9,14 +9,14 @@
 - The soremote account is now used to add nodes to the grid vs using socore. 
 - Community ID support for Zeek, osquery, and Suricata. You can now tie host events to connection logs!
 - Elastic 7.6.1 with ECS support.
-- Eval mode no longer uses Logstash for parsing (Filebeat -> ES Ingest)
-- Ingest node parsing for shipped osquery logs.
 - New set of Kibana dashboards that align with ECS.
-- Fleet standalone mode with improved API access.
+- Eval mode no longer uses Logstash for parsing (Filebeat -> ES Ingest)
+- Ingest node parsing for osquery-shipped logs (osquery, WEL, Sysmon).
+- Fleet standalone mode with improved Web UI & API access control.
 - Improved Fleet integration support.
-- Playbook now has full Windows Sigma community ruleset.
-- Playbook stability enhancements.
+- Playbook now has full Windows Sigma community ruleset builtin.
 - Automatic Sigma community rule updates.
+- Playbook stability enhancements.
 - Zeek health check. Zeek will now auto restart if a worker crashes.
 - zeekctl is now managed by salt.
 - Grafana dashboard improvements and cleanup.
@@ -27,8 +27,8 @@
 ### Known issues:
 
 - Updating users via the SOC ui is known to fail. To change a user, delete the user and re-add them. 
-
- 
+- Due to the move to ECS, the current Playbook plays may not alert correctly at this time.
+- The osquery MacOS package does not install correctly.
 
 
 ## Hybrid Hunter Alpha 1.1.4 - Feature Parity Release
