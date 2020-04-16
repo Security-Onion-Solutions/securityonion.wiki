@@ -2,6 +2,7 @@
 
 ### Changes:
 
+- Full support for Ubuntu 18.04. 16.04 is no longer supported for Hybrid Hunter.
 - Introduction of the Security Onion Console. Once logged in you are directly taken to the SOC.
 - New authentication using Kratos.
 - During install you must specify how you would like to access the SOC ui. This is for strict cookie security.
