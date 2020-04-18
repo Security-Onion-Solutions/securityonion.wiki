@@ -1,4 +1,4 @@
-# Hybrid Hunter Alpha ISO
+# Hybrid Hunter Beta ISO
 
 The current ISO image installs a base install of CentOS 7 and still requires internet access to download the proper docker containers. Here is a list of advantages of installing via ISO:
 
