@@ -40,6 +40,6 @@ SHA256: D69E327597AB429DCE13C1177BCE6C1FAD934E78A09F73D14778C2CAE616557B
 * Download the ISO image and verify using one or more of the checksums above.
 * Boot the ISO in a machine that meets the minimum hardware specs listed above.
 * Follow the prompts to complete the installation and reboot.  
-* Login using the user onion and the password you set.
+* Login using the user `onion` and the password you set.
 * Follow the prompts to configure your system.
 * Proceed to the [Quick Start Guide](Hybrid-Hunter-Quick-Start-Guide).
