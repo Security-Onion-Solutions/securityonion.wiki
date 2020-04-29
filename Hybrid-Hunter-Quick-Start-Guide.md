@@ -1,6 +1,6 @@
 This is a quick start guide to getting your Hybrid Hunter installation configured with all components once you complete the install. 
 
-**After the install is complete:**
+**Adjust firewall rules using so-allow**
 
 All firewall rules for the entire deployment are managed on the master.  You will want to allow your own IP address (or range) to access Hybrid Hunter as an analyst. Run the command below and select the analyst role:    
   
