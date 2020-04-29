@@ -8,7 +8,10 @@ All firewall rules for the entire deployment are managed on the master.  You wil
 
 [[images/so_allow.png|alt=so_allow]] 
 
-This process can take up to a minute if a highstate on the master is already running. Once `so-allow` has completed, you should be able to open your browser and connect to your Hybrid Hunter installation.  Login using the email address and password you specified in the installer.  The Security Onion Console allows you to manage user accounts and also provides links to separate web interfaces like Kibana, Grafana, TheHive and others.
+This process can take up to a minute if a highstate on the master is already running. 
+
+**Security Onion Console**
+Once `so-allow` has completed, you should be able to open your browser and connect to Security Onion Console on your Hybrid Hunter installation.  Login using the email address and corresponding password you specified in the installer.  The Security Onion Console allows you to manage user accounts and also provides links to separate web interfaces like Kibana, Grafana, TheHive and others.
 
 ### Grafana
 
