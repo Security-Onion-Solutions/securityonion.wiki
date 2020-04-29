@@ -1,6 +1,6 @@
 This is a quick start guide to getting your Hybrid Hunter installation configured with all components once you complete the install. 
 
-**Adjust firewall rules using so-allow**
+### Adjust firewall rules using so-allow
 
 All firewall rules for the entire deployment are managed on the master.  You will want to allow your own IP address (or range) to access Hybrid Hunter as an analyst. Run the command below and select the analyst role:    
   
@@ -10,7 +10,7 @@ All firewall rules for the entire deployment are managed on the master.  You wil
 
 This process can take up to a minute if a highstate on the master is already running. 
 
-**Security Onion Console**
+### Security Onion Console
 
 Once `so-allow` has completed, you should be able to open your browser and connect to Security Onion Console on your Hybrid Hunter installation.  Login using the email address and corresponding password you specified in the installer.  The Security Onion Console allows you to manage user accounts and also provides links to separate web interfaces like Kibana, Grafana, TheHive and others.
 
