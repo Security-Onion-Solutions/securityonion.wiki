@@ -12,7 +12,7 @@ This process can take up to a minute if a highstate on the master is already run
 
 ### Security Onion Console
 
-Once `so-allow` has completed, you should be able to open your browser and connect to Security Onion Console on your Hybrid Hunter installation.  Login using the email address and corresponding password you specified in the installer.  The Security Onion Console allows you to manage user accounts and also provides links to separate web interfaces like Kibana, Grafana, TheHive and others.
+Once `so-allow` has completed, you should be able to open your browser and connect to Security Onion Console on your Hybrid Hunter installation.  Login using the email address and corresponding password you specified in the installer.  The Security Onion Console allows you to manage user accounts and also provides links to separate web interfaces like Kibana, Grafana, TheHive, and others.
 
 ### Grafana
 
