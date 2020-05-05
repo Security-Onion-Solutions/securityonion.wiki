@@ -13,7 +13,7 @@ static:
 ```
 The static.sls configuration file houses global configuration settings for your entire grid. Most of these setting can be overridden in the sensorname.sls file.
 
-/opt/so/saltstack/pillar/sensors/sensorname.sls
+/opt/so/saltstack/pillar/minions/sensorname.sls
 
 ```
 sensor:
