@@ -2,6 +2,9 @@
 **Core Pipeline:** Filebeat [EVAL Node] --> ES Ingest [EVAL Node]   
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
 
+**Osquery Shipper Pipeline:** Osquery [Endpoint] --> Fleet [EVAL Node] --> ES Ingest via Core Pipeline  
+**Logs:** WEL, Osquery, syslog
+
 ### Standalone
 **Core Pipeline:** Filebeat [SA Node] --> Logstash [SA Node] --> Redis [SA Node] <--> Logstash [SA Node] --> ES Ingest [SA Node]  
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
