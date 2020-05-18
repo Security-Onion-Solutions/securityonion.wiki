@@ -1,20 +1,27 @@
 ### Eval
-**Pipeline:** Filebeat [EVAL Node] --> ES Ingest [EVAL Node]   
+**Core Pipeline:** Filebeat [EVAL Node] --> ES Ingest [EVAL Node]   
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
+
+### Standalone
+**Core Pipeline:** Filebeat [SA Node] --> Logstash [SA Node] --> Redis [SA Node] <--> Logstash [SA Node] --> ES Ingest [SA Node]  
+**Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
+
+**WinLogbeat:** Winlogbeat [Windows Endpoint]--> Logstash [SA Node] --> Redis [SA Node] <--> Logstash [SA Node] --> ES Ingest [SA Node]  
+**Logs:** WEL, Sysmon
 
 ### Fleet Standalone
 **Pipeline:** Filebeat [Fleet Node] --> Logstash [M | M+S] --> ES Ingest [S | M+S]  
 **Logs:** Osquery
 
 ### Master
-**Pipeline:** Filebeat [Fleet | Forward] --> Logstash [Master] --> ES Ingest [S]  
+**Core Pipeline:** Filebeat [Fleet | Forward] --> Logstash [Master] --> ES Ingest [S]  
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
 
 **WinLogbeat:** Winlogbeat [Windows Endpoint]--> Logstash [Master] --> ES Ingest [S]  
 **Logs:** WEL
 
 ### Master + Search
-**Pipeline:** Filebeat [Fleet | Forward] --> Logstash [M+S] --> ES Ingest [M+S]  
+**Core Pipeline:** Filebeat [Fleet | Forward] --> Logstash [M+S] --> ES Ingest [M+S]  
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
 
 **Pipeline:** Filebeat [M+S] --> Logstash [M+S] --> ES Ingest [M+S]  
