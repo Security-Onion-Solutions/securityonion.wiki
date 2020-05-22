@@ -27,7 +27,7 @@ Distributed:
 - Minimum 2 NICs for forward nodes
 - Minimum 40GB storage space
 
-## Version 1.2.2 Beta 1 ISO Download
+## Download
 
 [HH1.3.0-121.ISO](https://download.securityonion.net/file/Hybrid-Hunter/HH-1.3.0-121.iso)  
 
