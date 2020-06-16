@@ -6,9 +6,9 @@ All firewall rules for the entire deployment are managed on the master.  You wil
   
 `sudo so-allow`  
 
-[[images/so_allow.png|alt=so_allow]] 
+![so-allow](https://user-images.githubusercontent.com/954732/84795127-15f4bc00-afc5-11ea-8c2f-326ca1b6eb83.png)
 
-This process can take up to a minute if a highstate on the master is already running. 
+This process can take up to a minute if a salt `highstate` on the master is already running. 
 
 ### Security Onion Console
 
