@@ -26,17 +26,10 @@ Log into TheHive and add a user or change the admin account https://MASTERSERVER
 Username: `hiveadmin`  
 Password: `hivechangeme`
 
-### Configure Osquery
-Make sure you have DNS for this. You can use IP but we would highly recommend DNS.
+### Fleet / Osquery
+If you selected to install Fleet during the setup, you should be able to login to Fleet using the email & password that you entered during the installer. You can edit the password or add a new Fleet user within Fleet itself.
 
-Allow the range of your endpoints:  
-`sudo so-allow` 
-
-Run the osquery setup. This will create the packages needed for installing your agents as well as create the admin user for use with Fleet:  
-
-`sudo so-fleet-setup admin@myorg.com`
-
-It is recommended that you change this password inside the Fleet interface.
+Osquery packages were generated during setup - you can access these under `Downloads` in the Security Onion Console. They are customized specifically for your Security Onion install. Before you install a package on an endpoint, use `sudo so-allow` on your master to configure the SO firewall to allow inbound osquery connections.
 
 Refer to the [osquery documentation](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Osquery-with-Security-Onion) for further details.
 
