@@ -4,7 +4,9 @@
 
 - Complete overhaul of the way we handle custom and default settings and data. You will now see a default and local directory under the saltstack directory. All customizations are stored in local.
 - The way firewall rules are handled has been completely revamped. This will allow the user to customize firewall rules much easier. 
-- You can now change your password in SOC.
+- Users can now change their own password in SOC.
+- Hunt now allows users to enable auto-hunt. This is a toggle which, when enabled, automatically submits a new hunt when filtering, grouping, etc.
+- Title bar now reflects current Hunt query. This will assist users in locating a previous query from their browser history.
 - Zeek 3.0.7
 - Elastic 7.7.1
 - Suricata can now be used for meta data generation.
