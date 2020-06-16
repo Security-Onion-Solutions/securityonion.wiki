@@ -10,6 +10,11 @@
 - Elastic 7.7.1
 - Grafana dashboards now work properly in standalone mode.
 - Suricata can now be used for meta data generation.
+- Kibana Dashboard updates including osquery, community_id  
+- New Elasticsearch Ingest processor to generate community_id from any log that includes the required fields  
+- Community_id generated for additional logs: Zeek HTTP/SMTP/ , Sysmon shipped with Osquery or Winlogbeat  
+- Major streamlining of Fleet setup & configuration - no need to run a secondary setup script anymore 
+- Fleet Standalone node now includes the ability to set a FQDN to point osquery endpoints at  
 
  
 ### Known Issues:
