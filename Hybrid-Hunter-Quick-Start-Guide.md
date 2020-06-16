@@ -27,17 +27,20 @@ Username: `hiveadmin`
 Password: `hivechangeme`
 
 ### Fleet / Osquery
-If you selected to install Fleet during the setup, you should be able to login to Fleet using the email & password that you entered during the installer. You can edit the password or add a new Fleet user within Fleet itself.
+If you selected to install Fleet during the setup, you can now login to Fleet using the email & password that you entered during the installer. You can edit the password or add a new Fleet user within Fleet itself.
 
 Osquery packages were generated during setup - you can access these under `Downloads` in the Security Onion Console. They are customized specifically for your Security Onion install. Before you install a package on an endpoint, use `sudo so-allow` on your master to configure the SO firewall to allow inbound osquery connections.
 
-Refer to the [osquery documentation](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Osquery-with-Security-Onion) for further details.
-
 ### Playbook
 
-If you enabled Playbook during setup, you can now access it by navigating to: https://MASTERSERVER/playbook and login with the following credentials:
+If you enabled Playbook during setup, you can now login with the following credentials:
 
 Username: `analyst`   
 Password: `changeme`
 
 Refer to the [Playbook documentation](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki/Playbook) for further details.
+
+### Navigator
+
+If you enabled Navigator during setup, you can now access it - no login credentials required once you have authenticated through the Security Onion Console.
+
