@@ -14,7 +14,8 @@
 - New Elasticsearch Ingest processor to generate community_id from any log that includes the required fields  
 - Community_id generated for additional logs: Zeek HTTP/SMTP/ , Sysmon shipped with Osquery or Winlogbeat  
 - Major streamlining of Fleet setup & configuration - no need to run a secondary setup script anymore 
-- Fleet Standalone node now includes the ability to set a FQDN to point osquery endpoints at  
+- Fleet Standalone node now includes the ability to set a FQDN to point osquery endpoints to 
+- Distributed installs now support ingesting Windows Eventlogs via Winlogbeat - including full parsing support for Sysmon logs    
 
  
 ### Known Issues:
