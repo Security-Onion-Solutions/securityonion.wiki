@@ -29,7 +29,7 @@ Distributed:
 
 ## Download
 
-[HH1.3.0-121.ISO](https://download.securityonion.net/file/Hybrid-Hunter/HH-1.4.0-142.iso)  
+[HH1.4.0-142.ISO](https://download.securityonion.net/file/Hybrid-Hunter/HH-1.4.0-142.iso)  
 
 MD5: A929DD997ABAD7CCA36FB5B87F437D79  
 SHA1: E8F7ADB580B2FA8EA0AB06626DD8D356C6CD9439  
