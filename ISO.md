@@ -2,7 +2,7 @@
 
 The current ISO image installs a base install of CentOS 7 and still requires internet access to download the proper docker containers. Here is a list of advantages of installing via ISO:
 
-- All CentOS 7 updates as of May 2020.
+- All CentOS 7 updates as of June 2020.
 - Includes Docker, Salt, and Wazuh reducing overall install time.
 - All docker containers are now in the image to reduce the need to pull them from the internet.
 - Will detect multiple drives and you can choose which one to assign as /nsm.
