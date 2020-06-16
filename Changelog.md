@@ -7,6 +7,7 @@
 - You can now change your password in SOC.
 - Suricata will now properly rotate its logs.  
 - Zeek 3.0.7
+- Elastic 7.7.1
 - Grafana dashboards now work properly in standalone mode.
 - Suricata can now be used for meta data generation.
 
