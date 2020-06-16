@@ -2,6 +2,30 @@
 
 ### Changes:
 
+- Complete overhaul of the way we handle custom and default settings and data. You will now see a default and local directory under the saltstack directory. All customizations are stored in local.
+- The way firewall rules are handled has been completely revamped. This will allow the user to customize firewall rules much easier. 
+- You can now change your password in SOC.
+- Suricata will now properly rotate its logs.  
+- Zeek 3.0.7
+- Grafana dashboards now work properly in standalone mode.
+- Suricata can now be used for meta data generation.
+
+ 
+### Known Issues:
+
+- The Hunt feature is currently considered "Preview" and although very useful in its current state, not everything works. We wanted to get this out as soon as possible to get the feedback from you! Let us know what you want to see! Let us know what you think we should call it!
+- You cannot pivot to PCAP from Suricata alerts in Kibana or Hunt.
+- Navigator is currently not working when using hostname to access SOC. IP mode works correctly.
+- Updating users via the SOC ui is known to fail. To change a user, delete the user and re-add them. 
+- Due to the move to ECS, the current Playbook plays may not alert correctly at this time.
+- The osquery MacOS package does not install correctly.
+
+
+
+## Hybrid Hunter Beta 1.3.0 - Beta 2
+
+### Changes:
+
 - New Feature: Codename: "Onion Hunt". Select Hunt from the menu and start hunting down your adversaries! 
 - Improved ECS support.
 - Complete refactor of the setup to make it easier to follow.
