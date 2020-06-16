@@ -15,7 +15,8 @@
 - Community_id generated for additional logs: Zeek HTTP/SMTP/ , Sysmon shipped with Osquery or Winlogbeat  
 - Major streamlining of Fleet setup & configuration - no need to run a secondary setup script anymore 
 - Fleet Standalone node now includes the ability to set a FQDN to point osquery endpoints to 
-- Distributed installs now support ingesting Windows Eventlogs via Winlogbeat - including full parsing support for Sysmon logs    
+- Distributed installs now support ingesting Windows Eventlogs via Winlogbeat - includes full parsing support for Sysmon
+- SOC Downloads section now includes a link to the supported version of Winlogbeat     
 
  
 ### Known Issues:
