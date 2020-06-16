@@ -8,7 +8,7 @@
 - Zeek 3.0.7
 - Elastic 7.7.1
 - Suricata can now be used for meta data generation.
-- Suricata eve.json moved to `/nsm` to align with storage of other data
+- Suricata eve.json has been moved to `/nsm` to align with storage of other data.
 - Suricata will now properly rotate its logs.
 - Grafana dashboards now work properly in standalone mode.
 - Kibana Dashboard updates including osquery, community_id  
