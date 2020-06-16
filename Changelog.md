@@ -5,11 +5,12 @@
 - Complete overhaul of the way we handle custom and default settings and data. You will now see a default and local directory under the saltstack directory. All customizations are stored in local.
 - The way firewall rules are handled has been completely revamped. This will allow the user to customize firewall rules much easier. 
 - You can now change your password in SOC.
-- Suricata will now properly rotate its logs.  
 - Zeek 3.0.7
 - Elastic 7.7.1
-- Grafana dashboards now work properly in standalone mode.
 - Suricata can now be used for meta data generation.
+- Suricata eve.json moved to `/nsm` to align with storage of other data
+- Suricata will now properly rotate its logs.
+- Grafana dashboards now work properly in standalone mode.
 - Kibana Dashboard updates including osquery, community_id  
 - New Elasticsearch Ingest processor to generate community_id from any log that includes the required fields  
 - Community_id generated for additional logs: Zeek HTTP/SMTP/ , Sysmon shipped with Osquery or Winlogbeat  
@@ -17,6 +18,12 @@
 - Fleet Standalone node now includes the ability to set a FQDN to point osquery endpoints to 
 - Distributed installs now support ingesting Windows Eventlogs via Winlogbeat - includes full parsing support for Sysmon
 - SOC Downloads section now includes a link to the supported version of Winlogbeat     
+- Basic syslog ingestion capability now included
+- Elasticsearch index name transition fixes for various components
+- Updated URLs for pivot fields in Kibana
+- Instances of `hive` renamed to `thehive` 
+
+
 
  
 ### Known Issues:
