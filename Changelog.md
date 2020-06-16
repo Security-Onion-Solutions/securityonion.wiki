@@ -1,4 +1,4 @@
-## Hybrid Hunter Beta 1.3.0 - Beta 2
+## Hybrid Hunter Beta 1.4.0 - Beta 3
 
 ### Changes:
 
