@@ -46,7 +46,7 @@ If you enabled Navigator during setup, you can now access it - no login credenti
 
 ### Log Shipping
 
-You can ship your endpoint logs to Security Onion using a variety of methods including Wazuh, Osquery & Winglobeat.
+You can ship your endpoint logs to Security Onion using a variety of methods including Wazuh, Osquery & Winlogbeat.
 
 #### Winlogbeat
 
