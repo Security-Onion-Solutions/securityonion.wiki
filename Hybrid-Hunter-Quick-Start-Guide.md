@@ -52,7 +52,7 @@ You can ship your endpoint logs to Security Onion using a variety of methods inc
 
 Run `so-allow` and select `b` to allow your Winlogbeat agents to send their logs to Security Onion.
 
-Navigate to the Downloads page in the Security Onion Console and download the linked Winlogbeat agent - this link will take you to the correct version of Winlogbeat for your Elastic version. Install Winlogbeat and configure it to send logs to `MASTER:5044`.
+Navigate to the Downloads page in the Security Onion Console and download the linked Winlogbeat agent - this link will take you to the correct version of Winlogbeat for your Elastic version. Install Winlogbeat and configure it to send logs to `MASTER:5044`. Transport encryption is not enabled by default.
 
 If you are shipping Sysmon logs, confirm that your Winlogbeat configuration does not use the Elastic Sysmon module - Security Onion will do all the necessary parsing.
 
