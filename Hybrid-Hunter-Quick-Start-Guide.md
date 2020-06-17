@@ -44,3 +44,17 @@ Refer to the [Playbook documentation](https://github.com/Security-Onion-Solution
 
 If you enabled Navigator during setup, you can now access it - no login credentials required once you have authenticated through the Security Onion Console.
 
+### Log Shipping
+
+You can ship your endpoint logs to Security Onion using a variety of methods including Wazuh, Osquery & Winglobeat.
+
+#### Winlogbeat
+
+Run `so-allow` and select `b` to allow your Winlogbeat agents to send their logs to Security Onion.
+
+Navigate to the Downloads page in the Security Onion Console and download the linked Winlogbeat agent - this link will take you to the correct version of Winlogbeat for your Elastic version. Install Winlogbeat and configure it to send logs to `MASTER:5044`.
+
+If you are shipping Sysmon logs, confirm that your Winlogbeat configuration does not use the Elastic Sysmon module - Security Onion will do all the necessary parsing.
+
+
+
