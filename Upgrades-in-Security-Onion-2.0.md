@@ -1,0 +1,1 @@
+Starting in version 2.0.0-rc1 of Security Onion you can now run a simple update script. 
