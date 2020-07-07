@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/.**
+
 # PCAP via Sensoroni  
 PCAP is now available via pivot from Kibana to Sensoroni. Pivoting to PCAP from Kibana in Hybrid Hunter is the exact same process as the current version. Simply click the `_id` hyperlink on the session you would like to pull:
 
