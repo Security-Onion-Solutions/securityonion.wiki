@@ -1,3 +1,5 @@
+**NOTE! The information on this page has been added to https://securityonion.readthedocs.io/en/2.0/playbook.html.******
+
 ## Overview
 
 Playbook is a web application that allows you to create Detection Playbooks, which itself consists of individual `plays`. These plays are fully self-contained and describe the different aspects around the particular detection strategy.
