@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/wazuh.html.**
+
 Security Onion utilizes [Wazuh](https://wazuh.com/) as a native HIDS (host-based intrusion detection system) on each of the Security Onion nodes.
 
 The Wazuh components include:
