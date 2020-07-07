@@ -1,3 +1,5 @@
+**NOTE! The information on this page has been added to https://securityonion.readthedocs.io/en/2.0/osquery.html.**
+
 ### Osquery data in Kibana
 
 All osquery logs can be found by using the following query:  `event_type: osquery`
