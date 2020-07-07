@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/salt.html.**
+
 Information about the new configuration layout
 
 /opt/so/saltstack/pillar/static.sls
