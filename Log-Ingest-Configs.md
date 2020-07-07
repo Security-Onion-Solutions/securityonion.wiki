@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/ingest.html.**
+
 ### Eval
 **Core Pipeline:** Filebeat [EVAL Node] --> ES Ingest [EVAL Node]   
 **Logs:** Zeek, Suricata, Wazuh, Osquery/Fleet
