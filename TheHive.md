@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/hive.html.**
+
 New with HH 1.0.7 is the ability to install [TheHive](https://thehive-project.org/). TheHive is an incident response platform that you can escalate events from Kibana to work cases. This is a powerful tool that we will continue to experiment with to bring the best experience to Security Onion.
 
 To activate TheHive, run the following command on your master after your normal install of HH:
