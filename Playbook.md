@@ -1,4 +1,4 @@
-**NOTE! The information on this page has been added to https://securityonion.readthedocs.io/en/2.0/playbook.html.******
+**NOTE! The information on this page has been added to https://securityonion.readthedocs.io/en/2.0/playbook.html.**
 
 ## Overview
 
