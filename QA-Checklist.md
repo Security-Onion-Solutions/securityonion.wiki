@@ -1,3 +1,5 @@
+**NOTE! The information has been copied to https://github.com/Security-Onion-Solutions/securityonion/issues/871**
+
 ### BPF Functionality
 Responsible:
 
