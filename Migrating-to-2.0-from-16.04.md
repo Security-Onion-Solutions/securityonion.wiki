@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/appendix.html.**
+
 # Things to be aware of  
 
 * There will be no way to migrate users.
