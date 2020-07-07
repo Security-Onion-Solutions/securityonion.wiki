@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/release-notes.html.**
+
 ## Hybrid Hunter Beta 1.4.0 - Beta 3
 
 ### Changes:
