@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/cortex.html.**
+
 ### Introduction
 We use Cortex to provide additional context around data from Security Onion via TheHive.  Cortex allows us to perform additional actions on observables, like submit them for analysis, or perform response actions.
 
