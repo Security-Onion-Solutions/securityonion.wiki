@@ -1,3 +1,5 @@
+**NOTE! The information has been copied to https://securityonion.readthedocs.io/en/2.0/**
+
 This is a quick start guide to getting your Hybrid Hunter installation configured with all components once you complete the install. 
 
 ### Adjust firewall rules using so-allow
