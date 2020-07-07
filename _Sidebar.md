@@ -5,4 +5,3 @@
 [Change Log](Changelog)  
 [Configuration Layout](ConfigurationLayout)  
 [FAQ](FAQ)  
-[Configuring Osquery](Configuring-Osquery-with-Security-Onion)
