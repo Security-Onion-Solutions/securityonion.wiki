@@ -1,3 +1,5 @@
+**NOTE! The information on this page has been copied to https://securityonion.readthedocs.io/en/2.0/bpf.html.**
+
 # BPF
 BPF stands for Berkeley Packet Filter:  
 https://en.wikipedia.org/wiki/Berkeley_Packet_Filter  
