@@ -1,3 +1,5 @@
+**NOTE! The information below has been copied to https://securityonion.readthedocs.io/en/2.0/docker.html**
+
 # Docker Dependencies
 
 ## TheHive / Cortex
