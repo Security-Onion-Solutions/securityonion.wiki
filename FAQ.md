@@ -1,3 +1,5 @@
+**Please see our new documentation site at https://docs.securityonion.net/en/2.0/**
+
 ### Q. I don't have DNS name resolution in my environment. Will this cause problems with the installer?  
 A. We utilize strict SSL to help keep HH secure and due to that we require name resolution. In order for the master install to work correctly without DNS make sure your `/etc/hosts` file looks like the following:
 
