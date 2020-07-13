@@ -1,3 +1,5 @@
+**Please see our new documentation at https://docs.securityonion.net/en/2.0/**
+
 # Getting Started
 To access Grafana, navigate to: `https://<masterserver>/grafana`.
 
