@@ -1,3 +1,3 @@
-# Hybrid Hunter Beta ISO
+# ISO
 
 https://github.com/Security-Onion-Solutions/securityonion/blob/master/VERIFY_ISO.md
