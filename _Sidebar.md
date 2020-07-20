@@ -1,6 +1,1 @@
-[Home](https://github.com/Security-Onion-Solutions/securityonion-saltstack/wiki)  
 [ISO](ISO)  
-[Quick Start Guide](Hybrid-Hunter-Quick-Start-Guide)  
-[Change Log](Changelog)  
-[Configuration Layout](ConfigurationLayout)  
-[FAQ](FAQ)  
